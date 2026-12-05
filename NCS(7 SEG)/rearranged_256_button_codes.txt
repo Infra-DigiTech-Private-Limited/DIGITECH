@@ -1,0 +1,1541 @@
+REARRANGED BUTTON CODE TABLE
+Source order: CALL, EMERGENCY, TOILET, RESET
+Each button code contains 6 bytes corresponding to positions 21-26.
+==============================================================================
+
+SERIES 001 | SCODE 11000011
+  CALL     : AA 55 55 AA A5 55
+  EMERGENCY: AA 55 55 AA 5A 55
+  TOILET   : AA 55 55 AA 55 A5
+  RESET    : AA 55 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 002 | SCODE 11000111
+  CALL     : AA 55 5A AA A5 55
+  EMERGENCY: AA 55 5A AA 5A 55
+  TOILET   : AA 55 5A AA 55 A5
+  RESET    : AA 55 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 003 | SCODE 11001011
+  CALL     : AA 55 A5 AA A5 55
+  EMERGENCY: AA 55 A5 AA 5A 55
+  TOILET   : AA 55 A5 AA 55 A5
+  RESET    : AA 55 A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 004 | SCODE 11001111
+  CALL     : AA 55 AA AA A5 55
+  EMERGENCY: AA 55 AA AA 5A 55
+  TOILET   : AA 55 AA AA 55 A5
+  RESET    : AA 55 AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 005 | SCODE 11010011
+  CALL     : AA 5A 55 AA A5 55
+  EMERGENCY: AA 5A 55 AA 5A 55
+  TOILET   : AA 5A 55 AA 55 A5
+  RESET    : AA 5A 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 006 | SCODE 11010111
+  CALL     : AA 5A 5A AA A5 55
+  EMERGENCY: AA 5A 5A AA 5A 55
+  TOILET   : AA 5A 5A AA 55 A5
+  RESET    : AA 5A 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 007 | SCODE 11011011
+  CALL     : AA 5A A5 AA A5 55
+  EMERGENCY: AA 5A A5 AA 5A 55
+  TOILET   : AA 5A A5 AA 55 A5
+  RESET    : AA 5A A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 008 | SCODE 11011111
+  CALL     : AA 5A AA AA A5 55
+  EMERGENCY: AA 5A AA AA 5A 55
+  TOILET   : AA 5A AA AA 55 A5
+  RESET    : AA 5A AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 009 | SCODE 11100011
+  CALL     : AA A5 55 AA A5 55
+  EMERGENCY: AA A5 55 AA 5A 55
+  TOILET   : AA A5 55 AA 55 A5
+  RESET    : AA A5 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 010 | SCODE 11100111
+  CALL     : AA A5 5A AA A5 55
+  EMERGENCY: AA A5 5A AA 5A 55
+  TOILET   : AA A5 5A AA 55 A5
+  RESET    : AA A5 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 011 | SCODE 11101011
+  CALL     : AA A5 A5 AA A5 55
+  EMERGENCY: AA A5 A5 AA 5A 55
+  TOILET   : AA A5 A5 AA 55 A5
+  RESET    : AA A5 A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 012 | SCODE 11101111
+  CALL     : AA A5 AA AA A5 55
+  EMERGENCY: AA A5 AA AA 5A 55
+  TOILET   : AA A5 AA AA 55 A5
+  RESET    : AA A5 AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 013 | SCODE 11110011
+  CALL     : AA AA 55 AA A5 55
+  EMERGENCY: AA AA 55 AA 5A 55
+  TOILET   : AA AA 55 AA 55 A5
+  RESET    : AA AA 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 014 | SCODE 11110111
+  CALL     : AA AA 5A AA A5 55
+  EMERGENCY: AA AA 5A AA 5A 55
+  TOILET   : AA AA 5A AA 55 A5
+  RESET    : AA AA 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 015 | SCODE 11111011
+  CALL     : AA AA A5 AA A5 55
+  EMERGENCY: AA AA A5 AA 5A 55
+  TOILET   : AA AA A5 AA 55 A5
+  RESET    : AA AA A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 016 | SCODE 11111111
+  CALL     : AA AA AA AA A5 55
+  EMERGENCY: AA AA AA AA 5A 55
+  TOILET   : AA AA AA AA 55 A5
+  RESET    : AA AA AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 017 | SCODE 10000011
+  CALL     : A5 55 55 AA A5 55
+  EMERGENCY: A5 55 55 AA 5A 55
+  TOILET   : A5 55 55 AA 55 A5
+  RESET    : A5 55 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 018 | SCODE 10000111
+  CALL     : A5 55 5A AA A5 55
+  EMERGENCY: A5 55 5A AA 5A 55
+  TOILET   : A5 55 5A AA 55 A5
+  RESET    : A5 55 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 019 | SCODE 10001011
+  CALL     : A5 55 A5 AA A5 55
+  EMERGENCY: A5 55 A5 AA 5A 55
+  TOILET   : A5 55 A5 AA 55 A5
+  RESET    : A5 55 A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 020 | SCODE 10001111
+  CALL     : A5 55 AA AA A5 55
+  EMERGENCY: A5 55 AA AA 5A 55
+  TOILET   : A5 55 AA AA 55 A5
+  RESET    : A5 55 AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 021 | SCODE 10010011
+  CALL     : A5 5A 55 AA A5 55
+  EMERGENCY: A5 5A 55 AA 5A 55
+  TOILET   : A5 5A 55 AA 55 A5
+  RESET    : A5 5A 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 022 | SCODE 10010111
+  CALL     : A5 5A 5A AA A5 55
+  EMERGENCY: A5 5A 5A AA 5A 55
+  TOILET   : A5 5A 5A AA 55 A5
+  RESET    : A5 5A 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 023 | SCODE 10011011
+  CALL     : A5 5A A5 AA A5 55
+  EMERGENCY: A5 5A A5 AA 5A 55
+  TOILET   : A5 5A A5 AA 55 A5
+  RESET    : A5 5A A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 024 | SCODE 10011111
+  CALL     : A5 5A AA AA A5 55
+  EMERGENCY: A5 5A AA AA 5A 55
+  TOILET   : A5 5A AA AA 55 A5
+  RESET    : A5 5A AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 025 | SCODE 10100011
+  CALL     : A5 A5 55 AA A5 55
+  EMERGENCY: A5 A5 55 AA 5A 55
+  TOILET   : A5 A5 55 AA 55 A5
+  RESET    : A5 A5 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 026 | SCODE 10100111
+  CALL     : A5 A5 5A AA A5 55
+  EMERGENCY: A5 A5 5A AA 5A 55
+  TOILET   : A5 A5 5A AA 55 A5
+  RESET    : A5 A5 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 027 | SCODE 10101011
+  CALL     : A5 A5 A5 AA A5 55
+  EMERGENCY: A5 A5 A5 AA 5A 55
+  TOILET   : A5 A5 A5 AA 55 A5
+  RESET    : A5 A5 A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 028 | SCODE 10101111
+  CALL     : A5 A5 AA AA A5 55
+  EMERGENCY: A5 A5 AA AA 5A 55
+  TOILET   : A5 A5 AA AA 55 A5
+  RESET    : A5 A5 AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 029 | SCODE 10110011
+  CALL     : A5 AA 55 AA A5 55
+  EMERGENCY: A5 AA 55 AA 5A 55
+  TOILET   : A5 AA 55 AA 55 A5
+  RESET    : A5 AA 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 030 | SCODE 10110111
+  CALL     : A5 AA 5A AA A5 55
+  EMERGENCY: A5 AA 5A AA 5A 55
+  TOILET   : A5 AA 5A AA 55 A5
+  RESET    : A5 AA 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 031 | SCODE 10111011
+  CALL     : A5 AA A5 AA A5 55
+  EMERGENCY: A5 AA A5 AA 5A 55
+  TOILET   : A5 AA A5 AA 55 A5
+  RESET    : A5 AA A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 032 | SCODE 10111111
+  CALL     : A5 AA AA AA A5 55
+  EMERGENCY: A5 AA AA AA 5A 55
+  TOILET   : A5 AA AA AA 55 A5
+  RESET    : A5 AA AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 033 | SCODE 01000011
+  CALL     : 5A 55 55 AA A5 55
+  EMERGENCY: 5A 55 55 AA 5A 55
+  TOILET   : 5A 55 55 AA 55 A5
+  RESET    : 5A 55 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 034 | SCODE 01000111
+  CALL     : 5A 55 5A AA A5 55
+  EMERGENCY: 5A 55 5A AA 5A 55
+  TOILET   : 5A 55 5A AA 55 A5
+  RESET    : 5A 55 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 035 | SCODE 01001011
+  CALL     : 5A 55 A5 AA A5 55
+  EMERGENCY: 5A 55 A5 AA 5A 55
+  TOILET   : 5A 55 A5 AA 55 A5
+  RESET    : 5A 55 A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 036 | SCODE 01001111
+  CALL     : 5A 55 AA AA A5 55
+  EMERGENCY: 5A 55 AA AA 5A 55
+  TOILET   : 5A 55 AA AA 55 A5
+  RESET    : 5A 55 AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 037 | SCODE 01010011
+  CALL     : 5A 5A 55 AA A5 55
+  EMERGENCY: 5A 5A 55 AA 5A 55
+  TOILET   : 5A 5A 55 AA 55 A5
+  RESET    : 5A 5A 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 038 | SCODE 01010111
+  CALL     : 5A 5A 5A AA A5 55
+  EMERGENCY: 5A 5A 5A AA 5A 55
+  TOILET   : 5A 5A 5A AA 55 A5
+  RESET    : 5A 5A 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 039 | SCODE 01011011
+  CALL     : 5A 5A A5 AA A5 55
+  EMERGENCY: 5A 5A A5 AA 5A 55
+  TOILET   : 5A 5A A5 AA 55 A5
+  RESET    : 5A 5A A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 040 | SCODE 01011111
+  CALL     : 5A 5A AA AA A5 55
+  EMERGENCY: 5A 5A AA AA 5A 55
+  TOILET   : 5A 5A AA AA 55 A5
+  RESET    : 5A 5A AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 041 | SCODE 01100011
+  CALL     : 5A A5 55 AA A5 55
+  EMERGENCY: 5A A5 55 AA 5A 55
+  TOILET   : 5A A5 55 AA 55 A5
+  RESET    : 5A A5 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 042 | SCODE 01100111
+  CALL     : 5A A5 5A AA A5 55
+  EMERGENCY: 5A A5 5A AA 5A 55
+  TOILET   : 5A A5 5A AA 55 A5
+  RESET    : 5A A5 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 043 | SCODE 01101011
+  CALL     : 5A A5 A5 AA A5 55
+  EMERGENCY: 5A A5 A5 AA 5A 55
+  TOILET   : 5A A5 A5 AA 55 A5
+  RESET    : 5A A5 A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 044 | SCODE 01101111
+  CALL     : 5A A5 AA AA A5 55
+  EMERGENCY: 5A A5 AA AA 5A 55
+  TOILET   : 5A A5 AA AA 55 A5
+  RESET    : 5A A5 AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 045 | SCODE 01110011
+  CALL     : 5A AA 55 AA A5 55
+  EMERGENCY: 5A AA 55 AA 5A 55
+  TOILET   : 5A AA 55 AA 55 A5
+  RESET    : 5A AA 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 046 | SCODE 01110111
+  CALL     : 5A AA 5A AA A5 55
+  EMERGENCY: 5A AA 5A AA 5A 55
+  TOILET   : 5A AA 5A AA 55 A5
+  RESET    : 5A AA 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 047 | SCODE 01111011
+  CALL     : 5A AA A5 AA A5 55
+  EMERGENCY: 5A AA A5 AA 5A 55
+  TOILET   : 5A AA A5 AA 55 A5
+  RESET    : 5A AA A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 048 | SCODE 01111111
+  CALL     : 5A AA AA AA A5 55
+  EMERGENCY: 5A AA AA AA 5A 55
+  TOILET   : 5A AA AA AA 55 A5
+  RESET    : 5A AA AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 049 | SCODE 00000011
+  CALL     : 55 55 55 AA A5 55
+  EMERGENCY: 55 55 55 AA 5A 55
+  TOILET   : 55 55 55 AA 55 A5
+  RESET    : 55 55 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 050 | SCODE 00000111
+  CALL     : 55 55 5A AA A5 55
+  EMERGENCY: 55 55 5A AA 5A 55
+  TOILET   : 55 55 5A AA 55 A5
+  RESET    : 55 55 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 051 | SCODE 00001011
+  CALL     : 55 55 A5 AA A5 55
+  EMERGENCY: 55 55 A5 AA 5A 55
+  TOILET   : 55 55 A5 AA 55 A5
+  RESET    : 55 55 A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 052 | SCODE 00001111
+  CALL     : 55 55 AA AA A5 55
+  EMERGENCY: 55 55 AA AA 5A 55
+  TOILET   : 55 55 AA AA 55 A5
+  RESET    : 55 55 AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 053 | SCODE 00010011
+  CALL     : 55 5A 55 AA A5 55
+  EMERGENCY: 55 5A 55 AA 5A 55
+  TOILET   : 55 5A 55 AA 55 A5
+  RESET    : 55 5A 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 054 | SCODE 00010111
+  CALL     : 55 5A 5A AA A5 55
+  EMERGENCY: 55 5A 5A AA 5A 55
+  TOILET   : 55 5A 5A AA 55 A5
+  RESET    : 55 5A 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 055 | SCODE 00011011
+  CALL     : 55 5A A5 AA A5 55
+  EMERGENCY: 55 5A A5 AA 5A 55
+  TOILET   : 55 5A A5 AA 55 A5
+  RESET    : 55 5A A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 056 | SCODE 00011111
+  CALL     : 55 5A AA AA A5 55
+  EMERGENCY: 55 5A AA AA 5A 55
+  TOILET   : 55 5A AA AA 55 A5
+  RESET    : 55 5A AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 057 | SCODE 00100011
+  CALL     : 55 A5 55 AA A5 55
+  EMERGENCY: 55 A5 55 AA 5A 55
+  TOILET   : 55 A5 55 AA 55 A5
+  RESET    : 55 A5 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 058 | SCODE 00100111
+  CALL     : 55 A5 5A AA A5 55
+  EMERGENCY: 55 A5 5A AA 5A 55
+  TOILET   : 55 A5 5A AA 55 A5
+  RESET    : 55 A5 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 059 | SCODE 00101011
+  CALL     : 55 A5 A5 AA A5 55
+  EMERGENCY: 55 A5 A5 AA 5A 55
+  TOILET   : 55 A5 A5 AA 55 A5
+  RESET    : 55 A5 A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 060 | SCODE 00101111
+  CALL     : 55 A5 AA AA A5 55
+  EMERGENCY: 55 A5 AA AA 5A 55
+  TOILET   : 55 A5 AA AA 55 A5
+  RESET    : 55 A5 AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 061 | SCODE 00110011
+  CALL     : 55 AA 55 AA A5 55
+  EMERGENCY: 55 AA 55 AA 5A 55
+  TOILET   : 55 AA 55 AA 55 A5
+  RESET    : 55 AA 55 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 062 | SCODE 00110111
+  CALL     : 55 AA 5A AA A5 55
+  EMERGENCY: 55 AA 5A AA 5A 55
+  TOILET   : 55 AA 5A AA 55 A5
+  RESET    : 55 AA 5A AA 55 5A
+------------------------------------------------------------------------------
+SERIES 063 | SCODE 00111011
+  CALL     : 55 AA A5 AA A5 55
+  EMERGENCY: 55 AA A5 AA 5A 55
+  TOILET   : 55 AA A5 AA 55 A5
+  RESET    : 55 AA A5 AA 55 5A
+------------------------------------------------------------------------------
+SERIES 064 | SCODE 00111111
+  CALL     : 55 AA AA AA A5 55
+  EMERGENCY: 55 AA AA AA 5A 55
+  TOILET   : 55 AA AA AA 55 A5
+  RESET    : 55 AA AA AA 55 5A
+------------------------------------------------------------------------------
+SERIES 065 | SCODE 11000010
+  CALL     : AA 55 55 A5 A5 55
+  EMERGENCY: AA 55 55 A5 5A 55
+  TOILET   : AA 55 55 A5 55 A5
+  RESET    : AA 55 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 066 | SCODE 11000110
+  CALL     : AA 55 5A A5 A5 55
+  EMERGENCY: AA 55 5A A5 5A 55
+  TOILET   : AA 55 5A A5 55 A5
+  RESET    : AA 55 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 067 | SCODE 11001010
+  CALL     : AA 55 A5 A5 A5 55
+  EMERGENCY: AA 55 A5 A5 5A 55
+  TOILET   : AA 55 A5 A5 55 A5
+  RESET    : AA 55 A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 068 | SCODE 11001110
+  CALL     : AA 55 AA A5 A5 55
+  EMERGENCY: AA 55 AA A5 5A 55
+  TOILET   : AA 55 AA A5 55 A5
+  RESET    : AA 55 AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 069 | SCODE 11010010
+  CALL     : AA 5A 55 A5 A5 55
+  EMERGENCY: AA 5A 55 A5 5A 55
+  TOILET   : AA 5A 55 A5 55 A5
+  RESET    : AA 5A 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 070 | SCODE 11010110
+  CALL     : AA 5A 5A A5 A5 55
+  EMERGENCY: AA 5A 5A A5 5A 55
+  TOILET   : AA 5A 5A A5 55 A5
+  RESET    : AA 5A 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 071 | SCODE 11011010
+  CALL     : AA 5A A5 A5 A5 55
+  EMERGENCY: AA 5A A5 A5 5A 55
+  TOILET   : AA 5A A5 A5 55 A5
+  RESET    : AA 5A A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 072 | SCODE 11011110
+  CALL     : AA 5A AA A5 A5 55
+  EMERGENCY: AA 5A AA A5 5A 55
+  TOILET   : AA 5A AA A5 55 A5
+  RESET    : AA 5A AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 073 | SCODE 11100010
+  CALL     : AA A5 55 A5 A5 55
+  EMERGENCY: AA A5 55 A5 5A 55
+  TOILET   : AA A5 55 A5 55 A5
+  RESET    : AA A5 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 074 | SCODE 11100110
+  CALL     : AA A5 5A A5 A5 55
+  EMERGENCY: AA A5 5A A5 5A 55
+  TOILET   : AA A5 5A A5 55 A5
+  RESET    : AA A5 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 075 | SCODE 11101010
+  CALL     : AA A5 A5 A5 A5 55
+  EMERGENCY: AA A5 A5 A5 5A 55
+  TOILET   : AA A5 A5 A5 55 A5
+  RESET    : AA A5 A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 076 | SCODE 11101110
+  CALL     : AA A5 AA A5 A5 55
+  EMERGENCY: AA A5 AA A5 5A 55
+  TOILET   : AA A5 AA A5 55 A5
+  RESET    : AA A5 AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 077 | SCODE 11110010
+  CALL     : AA AA 55 A5 A5 55
+  EMERGENCY: AA AA 55 A5 5A 55
+  TOILET   : AA AA 55 A5 55 A5
+  RESET    : AA AA 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 078 | SCODE 11110110
+  CALL     : AA AA 5A A5 A5 55
+  EMERGENCY: AA AA 5A A5 5A 55
+  TOILET   : AA AA 5A A5 55 A5
+  RESET    : AA AA 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 079 | SCODE 11111010
+  CALL     : AA AA A5 A5 A5 55
+  EMERGENCY: AA AA A5 A5 5A 55
+  TOILET   : AA AA A5 A5 55 A5
+  RESET    : AA AA A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 080 | SCODE 11111110
+  CALL     : AA AA AA A5 A5 55
+  EMERGENCY: AA AA AA A5 5A 55
+  TOILET   : AA AA AA A5 55 A5
+  RESET    : AA AA AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 081 | SCODE 10000010
+  CALL     : A5 55 55 A5 A5 55
+  EMERGENCY: A5 55 55 A5 5A 55
+  TOILET   : A5 55 55 A5 55 A5
+  RESET    : A5 55 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 082 | SCODE 10000110
+  CALL     : A5 55 5A A5 A5 55
+  EMERGENCY: A5 55 5A A5 5A 55
+  TOILET   : A5 55 5A A5 55 A5
+  RESET    : A5 55 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 083 | SCODE 10001010
+  CALL     : A5 55 A5 A5 A5 55
+  EMERGENCY: A5 55 A5 A5 5A 55
+  TOILET   : A5 55 A5 A5 55 A5
+  RESET    : A5 55 A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 084 | SCODE 10001110
+  CALL     : A5 55 AA A5 A5 55
+  EMERGENCY: A5 55 AA A5 5A 55
+  TOILET   : A5 55 AA A5 55 A5
+  RESET    : A5 55 AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 085 | SCODE 10010010
+  CALL     : A5 5A 55 A5 A5 55
+  EMERGENCY: A5 5A 55 A5 5A 55
+  TOILET   : A5 5A 55 A5 55 A5
+  RESET    : A5 5A 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 086 | SCODE 10010110
+  CALL     : A5 5A 5A A5 A5 55
+  EMERGENCY: A5 5A 5A A5 5A 55
+  TOILET   : A5 5A 5A A5 55 A5
+  RESET    : A5 5A 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 087 | SCODE 10011010
+  CALL     : A5 5A A5 A5 A5 55
+  EMERGENCY: A5 5A A5 A5 5A 55
+  TOILET   : A5 5A A5 A5 55 A5
+  RESET    : A5 5A A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 088 | SCODE 10011110
+  CALL     : A5 5A AA A5 A5 55
+  EMERGENCY: A5 5A AA A5 5A 55
+  TOILET   : A5 5A AA A5 55 A5
+  RESET    : A5 5A AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 089 | SCODE 10100010
+  CALL     : A5 A5 55 A5 A5 55
+  EMERGENCY: A5 A5 55 A5 5A 55
+  TOILET   : A5 A5 55 A5 55 A5
+  RESET    : A5 A5 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 090 | SCODE 10100110
+  CALL     : A5 A5 5A A5 A5 55
+  EMERGENCY: A5 A5 5A A5 5A 55
+  TOILET   : A5 A5 5A A5 55 A5
+  RESET    : A5 A5 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 091 | SCODE 10101010
+  CALL     : A5 A5 A5 A5 A5 55
+  EMERGENCY: A5 A5 A5 A5 5A 55
+  TOILET   : A5 A5 A5 A5 55 A5
+  RESET    : A5 A5 A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 092 | SCODE 10101110
+  CALL     : A5 A5 AA A5 A5 55
+  EMERGENCY: A5 A5 AA A5 5A 55
+  TOILET   : A5 A5 AA A5 55 A5
+  RESET    : A5 A5 AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 093 | SCODE 10110010
+  CALL     : A5 AA 55 A5 A5 55
+  EMERGENCY: A5 AA 55 A5 5A 55
+  TOILET   : A5 AA 55 A5 55 A5
+  RESET    : A5 AA 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 094 | SCODE 10110110
+  CALL     : A5 AA 5A A5 A5 55
+  EMERGENCY: A5 AA 5A A5 5A 55
+  TOILET   : A5 AA 5A A5 55 A5
+  RESET    : A5 AA 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 095 | SCODE 10111010
+  CALL     : A5 AA A5 A5 A5 55
+  EMERGENCY: A5 AA A5 A5 5A 55
+  TOILET   : A5 AA A5 A5 55 A5
+  RESET    : A5 AA A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 096 | SCODE 10111110
+  CALL     : A5 AA AA A5 A5 55
+  EMERGENCY: A5 AA AA A5 5A 55
+  TOILET   : A5 AA AA A5 55 A5
+  RESET    : A5 AA AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 097 | SCODE 01000010
+  CALL     : 5A 55 55 A5 A5 55
+  EMERGENCY: 5A 55 55 A5 5A 55
+  TOILET   : 5A 55 55 A5 55 A5
+  RESET    : 5A 55 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 098 | SCODE 01000110
+  CALL     : 5A 55 5A A5 A5 55
+  EMERGENCY: 5A 55 5A A5 5A 55
+  TOILET   : 5A 55 5A A5 55 A5
+  RESET    : 5A 55 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 099 | SCODE 01001010
+  CALL     : 5A 55 A5 A5 A5 55
+  EMERGENCY: 5A 55 A5 A5 5A 55
+  TOILET   : 5A 55 A5 A5 55 A5
+  RESET    : 5A 55 A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 100 | SCODE 01001110
+  CALL     : 5A 55 AA A5 A5 55
+  EMERGENCY: 5A 55 AA A5 5A 55
+  TOILET   : 5A 55 AA A5 55 A5
+  RESET    : 5A 55 AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 101 | SCODE 01010010
+  CALL     : 5A 5A 55 A5 A5 55
+  EMERGENCY: 5A 5A 55 A5 5A 55
+  TOILET   : 5A 5A 55 A5 55 A5
+  RESET    : 5A 5A 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 102 | SCODE 01010110
+  CALL     : 5A 5A 5A A5 A5 55
+  EMERGENCY: 5A 5A 5A A5 5A 55
+  TOILET   : 5A 5A 5A A5 55 A5
+  RESET    : 5A 5A 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 103 | SCODE 01011010
+  CALL     : 5A 5A A5 A5 A5 55
+  EMERGENCY: 5A 5A A5 A5 5A 55
+  TOILET   : 5A 5A A5 A5 55 A5
+  RESET    : 5A 5A A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 104 | SCODE 01011110
+  CALL     : 5A 5A AA A5 A5 55
+  EMERGENCY: 5A 5A AA A5 5A 55
+  TOILET   : 5A 5A AA A5 55 A5
+  RESET    : 5A 5A AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 105 | SCODE 01100010
+  CALL     : 5A A5 55 A5 A5 55
+  EMERGENCY: 5A A5 55 A5 5A 55
+  TOILET   : 5A A5 55 A5 55 A5
+  RESET    : 5A A5 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 106 | SCODE 01100110
+  CALL     : 5A A5 5A A5 A5 55
+  EMERGENCY: 5A A5 5A A5 5A 55
+  TOILET   : 5A A5 5A A5 55 A5
+  RESET    : 5A A5 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 107 | SCODE 01101010
+  CALL     : 5A A5 A5 A5 A5 55
+  EMERGENCY: 5A A5 A5 A5 5A 55
+  TOILET   : 5A A5 A5 A5 55 A5
+  RESET    : 5A A5 A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 108 | SCODE 01101110
+  CALL     : 5A A5 AA A5 A5 55
+  EMERGENCY: 5A A5 AA A5 5A 55
+  TOILET   : 5A A5 AA A5 55 A5
+  RESET    : 5A A5 AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 109 | SCODE 01110010
+  CALL     : 5A AA 55 A5 A5 55
+  EMERGENCY: 5A AA 55 A5 5A 55
+  TOILET   : 5A AA 55 A5 55 A5
+  RESET    : 5A AA 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 110 | SCODE 01110110
+  CALL     : 5A AA 5A A5 A5 55
+  EMERGENCY: 5A AA 5A A5 5A 55
+  TOILET   : 5A AA 5A A5 55 A5
+  RESET    : 5A AA 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 111 | SCODE 01111010
+  CALL     : 5A AA A5 A5 A5 55
+  EMERGENCY: 5A AA A5 A5 5A 55
+  TOILET   : 5A AA A5 A5 55 A5
+  RESET    : 5A AA A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 112 | SCODE 01111110
+  CALL     : 5A AA AA A5 A5 55
+  EMERGENCY: 5A AA AA A5 5A 55
+  TOILET   : 5A AA AA A5 55 A5
+  RESET    : 5A AA AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 113 | SCODE 00000010
+  CALL     : 55 55 55 A5 A5 55
+  EMERGENCY: 55 55 55 A5 5A 55
+  TOILET   : 55 55 55 A5 55 A5
+  RESET    : 55 55 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 114 | SCODE 00000110
+  CALL     : 55 55 5A A5 A5 55
+  EMERGENCY: 55 55 5A A5 5A 55
+  TOILET   : 55 55 5A A5 55 A5
+  RESET    : 55 55 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 115 | SCODE 00001010
+  CALL     : 55 55 A5 A5 A5 55
+  EMERGENCY: 55 55 A5 A5 5A 55
+  TOILET   : 55 55 A5 A5 55 A5
+  RESET    : 55 55 A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 116 | SCODE 00001110
+  CALL     : 55 55 AA A5 A5 55
+  EMERGENCY: 55 55 AA A5 5A 55
+  TOILET   : 55 55 AA A5 55 A5
+  RESET    : 55 55 AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 117 | SCODE 00010010
+  CALL     : 55 5A 55 A5 A5 55
+  EMERGENCY: 55 5A 55 A5 5A 55
+  TOILET   : 55 5A 55 A5 55 A5
+  RESET    : 55 5A 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 118 | SCODE 00010110
+  CALL     : 55 5A 5A A5 A5 55
+  EMERGENCY: 55 5A 5A A5 5A 55
+  TOILET   : 55 5A 5A A5 55 A5
+  RESET    : 55 5A 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 119 | SCODE 00011010
+  CALL     : 55 5A A5 A5 A5 55
+  EMERGENCY: 55 5A A5 A5 5A 55
+  TOILET   : 55 5A A5 A5 55 A5
+  RESET    : 55 5A A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 120 | SCODE 00011110
+  CALL     : 55 5A AA A5 A5 55
+  EMERGENCY: 55 5A AA A5 5A 55
+  TOILET   : 55 5A AA A5 55 A5
+  RESET    : 55 5A AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 121 | SCODE 00100010
+  CALL     : 55 A5 55 A5 A5 55
+  EMERGENCY: 55 A5 55 A5 5A 55
+  TOILET   : 55 A5 55 A5 55 A5
+  RESET    : 55 A5 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 122 | SCODE 00100110
+  CALL     : 55 A5 5A A5 A5 55
+  EMERGENCY: 55 A5 5A A5 5A 55
+  TOILET   : 55 A5 5A A5 55 A5
+  RESET    : 55 A5 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 123 | SCODE 00101010
+  CALL     : 55 A5 A5 A5 A5 55
+  EMERGENCY: 55 A5 A5 A5 5A 55
+  TOILET   : 55 A5 A5 A5 55 A5
+  RESET    : 55 A5 A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 124 | SCODE 00101110
+  CALL     : 55 A5 AA A5 A5 55
+  EMERGENCY: 55 A5 AA A5 5A 55
+  TOILET   : 55 A5 AA A5 55 A5
+  RESET    : 55 A5 AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 125 | SCODE 00110010
+  CALL     : 55 AA 55 A5 A5 55
+  EMERGENCY: 55 AA 55 A5 5A 55
+  TOILET   : 55 AA 55 A5 55 A5
+  RESET    : 55 AA 55 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 126 | SCODE 00110110
+  CALL     : 55 AA 5A A5 A5 55
+  EMERGENCY: 55 AA 5A A5 5A 55
+  TOILET   : 55 AA 5A A5 55 A5
+  RESET    : 55 AA 5A A5 55 5A
+------------------------------------------------------------------------------
+SERIES 127 | SCODE 00111010
+  CALL     : 55 AA A5 A5 A5 55
+  EMERGENCY: 55 AA A5 A5 5A 55
+  TOILET   : 55 AA A5 A5 55 A5
+  RESET    : 55 AA A5 A5 55 5A
+------------------------------------------------------------------------------
+SERIES 128 | SCODE 00111110
+  CALL     : 55 AA AA A5 A5 55
+  EMERGENCY: 55 AA AA A5 5A 55
+  TOILET   : 55 AA AA A5 55 A5
+  RESET    : 55 AA AA A5 55 5A
+------------------------------------------------------------------------------
+SERIES 129 | SCODE 11000001
+  CALL     : AA 55 55 5A A5 55
+  EMERGENCY: AA 55 55 5A 5A 55
+  TOILET   : AA 55 55 5A 55 A5
+  RESET    : AA 55 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 130 | SCODE 11000101
+  CALL     : AA 55 5A 5A A5 55
+  EMERGENCY: AA 55 5A 5A 5A 55
+  TOILET   : AA 55 5A 5A 55 A5
+  RESET    : AA 55 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 131 | SCODE 11001001
+  CALL     : AA 55 A5 5A A5 55
+  EMERGENCY: AA 55 A5 5A 5A 55
+  TOILET   : AA 55 A5 5A 55 A5
+  RESET    : AA 55 A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 132 | SCODE 11001101
+  CALL     : AA 55 AA 5A A5 55
+  EMERGENCY: AA 55 AA 5A 5A 55
+  TOILET   : AA 55 AA 5A 55 A5
+  RESET    : AA 55 AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 133 | SCODE 11010001
+  CALL     : AA 5A 55 5A A5 55
+  EMERGENCY: AA 5A 55 5A 5A 55
+  TOILET   : AA 5A 55 5A 55 A5
+  RESET    : AA 5A 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 134 | SCODE 11010101
+  CALL     : AA 5A 5A 5A A5 55
+  EMERGENCY: AA 5A 5A 5A 5A 55
+  TOILET   : AA 5A 5A 5A 55 A5
+  RESET    : AA 5A 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 135 | SCODE 11011001
+  CALL     : AA 5A A5 5A A5 55
+  EMERGENCY: AA 5A A5 5A 5A 55
+  TOILET   : AA 5A A5 5A 55 A5
+  RESET    : AA 5A A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 136 | SCODE 11011101
+  CALL     : AA 5A AA 5A A5 55
+  EMERGENCY: AA 5A AA 5A 5A 55
+  TOILET   : AA 5A AA 5A 55 A5
+  RESET    : AA 5A AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 137 | SCODE 11100001
+  CALL     : AA A5 55 5A A5 55
+  EMERGENCY: AA A5 55 5A 5A 55
+  TOILET   : AA A5 55 5A 55 A5
+  RESET    : AA A5 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 138 | SCODE 11100101
+  CALL     : AA A5 5A 5A A5 55
+  EMERGENCY: AA A5 5A 5A 5A 55
+  TOILET   : AA A5 5A 5A 55 A5
+  RESET    : AA A5 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 139 | SCODE 11101001
+  CALL     : AA A5 A5 5A A5 55
+  EMERGENCY: AA A5 A5 5A 5A 55
+  TOILET   : AA A5 A5 5A 55 A5
+  RESET    : AA A5 A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 140 | SCODE 11101101
+  CALL     : AA A5 AA 5A A5 55
+  EMERGENCY: AA A5 AA 5A 5A 55
+  TOILET   : AA A5 AA 5A 55 A5
+  RESET    : AA A5 AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 141 | SCODE 11110001
+  CALL     : AA AA 55 5A A5 55
+  EMERGENCY: AA AA 55 5A 5A 55
+  TOILET   : AA AA 55 5A 55 A5
+  RESET    : AA AA 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 142 | SCODE 11110101
+  CALL     : AA AA 5A 5A A5 55
+  EMERGENCY: AA AA 5A 5A 5A 55
+  TOILET   : AA AA 5A 5A 55 A5
+  RESET    : AA AA 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 143 | SCODE 11111001
+  CALL     : AA AA A5 5A A5 55
+  EMERGENCY: AA AA A5 5A 5A 55
+  TOILET   : AA AA A5 5A 55 A5
+  RESET    : AA AA A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 144 | SCODE 11111101
+  CALL     : AA AA AA 5A A5 55
+  EMERGENCY: AA AA AA 5A 5A 55
+  TOILET   : AA AA AA 5A 55 A5
+  RESET    : AA AA AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 145 | SCODE 10000001
+  CALL     : A5 55 55 5A A5 55
+  EMERGENCY: A5 55 55 5A 5A 55
+  TOILET   : A5 55 55 5A 55 A5
+  RESET    : A5 55 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 146 | SCODE 10000101
+  CALL     : A5 55 5A 5A A5 55
+  EMERGENCY: A5 55 5A 5A 5A 55
+  TOILET   : A5 55 5A 5A 55 A5
+  RESET    : A5 55 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 147 | SCODE 10001001
+  CALL     : A5 55 A5 5A A5 55
+  EMERGENCY: A5 55 A5 5A 5A 55
+  TOILET   : A5 55 A5 5A 55 A5
+  RESET    : A5 55 A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 148 | SCODE 10001101
+  CALL     : A5 55 AA 5A A5 55
+  EMERGENCY: A5 55 AA 5A 5A 55
+  TOILET   : A5 55 AA 5A 55 A5
+  RESET    : A5 55 AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 149 | SCODE 10010001
+  CALL     : A5 5A 55 5A A5 55
+  EMERGENCY: A5 5A 55 5A 5A 55
+  TOILET   : A5 5A 55 5A 55 A5
+  RESET    : A5 5A 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 150 | SCODE 10010101
+  CALL     : A5 5A 5A 5A A5 55
+  EMERGENCY: A5 5A 5A 5A 5A 55
+  TOILET   : A5 5A 5A 5A 55 A5
+  RESET    : A5 5A 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 151 | SCODE 10011001
+  CALL     : A5 5A A5 5A A5 55
+  EMERGENCY: A5 5A A5 5A 5A 55
+  TOILET   : A5 5A A5 5A 55 A5
+  RESET    : A5 5A A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 152 | SCODE 10011101
+  CALL     : A5 5A AA 5A A5 55
+  EMERGENCY: A5 5A AA 5A 5A 55
+  TOILET   : A5 5A AA 5A 55 A5
+  RESET    : A5 5A AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 153 | SCODE 10100001
+  CALL     : A5 A5 55 5A A5 55
+  EMERGENCY: A5 A5 55 5A 5A 55
+  TOILET   : A5 A5 55 5A 55 A5
+  RESET    : A5 A5 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 154 | SCODE 10100101
+  CALL     : A5 A5 5A 5A A5 55
+  EMERGENCY: A5 A5 5A 5A 5A 55
+  TOILET   : A5 A5 5A 5A 55 A5
+  RESET    : A5 A5 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 155 | SCODE 10101001
+  CALL     : A5 A5 A5 5A A5 55
+  EMERGENCY: A5 A5 A5 5A 5A 55
+  TOILET   : A5 A5 A5 5A 55 A5
+  RESET    : A5 A5 A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 156 | SCODE 10101101
+  CALL     : A5 A5 AA 5A A5 55
+  EMERGENCY: A5 A5 AA 5A 5A 55
+  TOILET   : A5 A5 AA 5A 55 A5
+  RESET    : A5 A5 AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 157 | SCODE 10110001
+  CALL     : A5 AA 55 5A A5 55
+  EMERGENCY: A5 AA 55 5A 5A 55
+  TOILET   : A5 AA 55 5A 55 A5
+  RESET    : A5 AA 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 158 | SCODE 10110101
+  CALL     : A5 AA 5A 5A A5 55
+  EMERGENCY: A5 AA 5A 5A 5A 55
+  TOILET   : A5 AA 5A 5A 55 A5
+  RESET    : A5 AA 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 159 | SCODE 10111001
+  CALL     : A5 AA A5 5A A5 55
+  EMERGENCY: A5 AA A5 5A 5A 55
+  TOILET   : A5 AA A5 5A 55 A5
+  RESET    : A5 AA A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 160 | SCODE 10111101
+  CALL     : A5 AA AA 5A A5 55
+  EMERGENCY: A5 AA AA 5A 5A 55
+  TOILET   : A5 AA AA 5A 55 A5
+  RESET    : A5 AA AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 161 | SCODE 01000001
+  CALL     : 5A 55 55 5A A5 55
+  EMERGENCY: 5A 55 55 5A 5A 55
+  TOILET   : 5A 55 55 5A 55 A5
+  RESET    : 5A 55 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 162 | SCODE 01000101
+  CALL     : 5A 55 5A 5A A5 55
+  EMERGENCY: 5A 55 5A 5A 5A 55
+  TOILET   : 5A 55 5A 5A 55 A5
+  RESET    : 5A 55 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 163 | SCODE 01001001
+  CALL     : 5A 55 A5 5A A5 55
+  EMERGENCY: 5A 55 A5 5A 5A 55
+  TOILET   : 5A 55 A5 5A 55 A5
+  RESET    : 5A 55 A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 164 | SCODE 01001101
+  CALL     : 5A 55 AA 5A A5 55
+  EMERGENCY: 5A 55 AA 5A 5A 55
+  TOILET   : 5A 55 AA 5A 55 A5
+  RESET    : 5A 55 AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 165 | SCODE 01010001
+  CALL     : 5A 5A 55 5A A5 55
+  EMERGENCY: 5A 5A 55 5A 5A 55
+  TOILET   : 5A 5A 55 5A 55 A5
+  RESET    : 5A 5A 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 166 | SCODE 01010101
+  CALL     : 5A 5A 5A 5A A5 55
+  EMERGENCY: 5A 5A 5A 5A 5A 55
+  TOILET   : 5A 5A 5A 5A 55 A5
+  RESET    : 5A 5A 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 167 | SCODE 01011001
+  CALL     : 5A 5A A5 5A A5 55
+  EMERGENCY: 5A 5A A5 5A 5A 55
+  TOILET   : 5A 5A A5 5A 55 A5
+  RESET    : 5A 5A A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 168 | SCODE 01011101
+  CALL     : 5A 5A AA 5A A5 55
+  EMERGENCY: 5A 5A AA 5A 5A 55
+  TOILET   : 5A 5A AA 5A 55 A5
+  RESET    : 5A 5A AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 169 | SCODE 01100001
+  CALL     : 5A A5 55 5A A5 55
+  EMERGENCY: 5A A5 55 5A 5A 55
+  TOILET   : 5A A5 55 5A 55 A5
+  RESET    : 5A A5 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 170 | SCODE 01100101
+  CALL     : 5A A5 5A 5A A5 55
+  EMERGENCY: 5A A5 5A 5A 5A 55
+  TOILET   : 5A A5 5A 5A 55 A5
+  RESET    : 5A A5 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 171 | SCODE 01101001
+  CALL     : 5A A5 A5 5A A5 55
+  EMERGENCY: 5A A5 A5 5A 5A 55
+  TOILET   : 5A A5 A5 5A 55 A5
+  RESET    : 5A A5 A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 172 | SCODE 01101101
+  CALL     : 5A A5 AA 5A A5 55
+  EMERGENCY: 5A A5 AA 5A 5A 55
+  TOILET   : 5A A5 AA 5A 55 A5
+  RESET    : 5A A5 AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 173 | SCODE 01110001
+  CALL     : 5A AA 55 5A A5 55
+  EMERGENCY: 5A AA 55 5A 5A 55
+  TOILET   : 5A AA 55 5A 55 A5
+  RESET    : 5A AA 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 174 | SCODE 01110101
+  CALL     : 5A AA 5A 5A A5 55
+  EMERGENCY: 5A AA 5A 5A 5A 55
+  TOILET   : 5A AA 5A 5A 55 A5
+  RESET    : 5A AA 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 175 | SCODE 01111001
+  CALL     : 5A AA A5 5A A5 55
+  EMERGENCY: 5A AA A5 5A 5A 55
+  TOILET   : 5A AA A5 5A 55 A5
+  RESET    : 5A AA A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 176 | SCODE 01111101
+  CALL     : 5A AA AA 5A A5 55
+  EMERGENCY: 5A AA AA 5A 5A 55
+  TOILET   : 5A AA AA 5A 55 A5
+  RESET    : 5A AA AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 177 | SCODE 00000001
+  CALL     : 55 55 55 5A A5 55
+  EMERGENCY: 55 55 55 5A 5A 55
+  TOILET   : 55 55 55 5A 55 A5
+  RESET    : 55 55 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 178 | SCODE 00000101
+  CALL     : 55 55 5A 5A A5 55
+  EMERGENCY: 55 55 5A 5A 5A 55
+  TOILET   : 55 55 5A 5A 55 A5
+  RESET    : 55 55 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 179 | SCODE 00001001
+  CALL     : 55 55 A5 5A A5 55
+  EMERGENCY: 55 55 A5 5A 5A 55
+  TOILET   : 55 55 A5 5A 55 A5
+  RESET    : 55 55 A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 180 | SCODE 00001101
+  CALL     : 55 55 AA 5A A5 55
+  EMERGENCY: 55 55 AA 5A 5A 55
+  TOILET   : 55 55 AA 5A 55 A5
+  RESET    : 55 55 AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 181 | SCODE 00010001
+  CALL     : 55 5A 55 5A A5 55
+  EMERGENCY: 55 5A 55 5A 5A 55
+  TOILET   : 55 5A 55 5A 55 A5
+  RESET    : 55 5A 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 182 | SCODE 00010101
+  CALL     : 55 5A 5A 5A A5 55
+  EMERGENCY: 55 5A 5A 5A 5A 55
+  TOILET   : 55 5A 5A 5A 55 A5
+  RESET    : 55 5A 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 183 | SCODE 00011001
+  CALL     : 55 5A A5 5A A5 55
+  EMERGENCY: 55 5A A5 5A 5A 55
+  TOILET   : 55 5A A5 5A 55 A5
+  RESET    : 55 5A A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 184 | SCODE 00011101
+  CALL     : 55 5A AA 5A A5 55
+  EMERGENCY: 55 5A AA 5A 5A 55
+  TOILET   : 55 5A AA 5A 55 A5
+  RESET    : 55 5A AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 185 | SCODE 00100001
+  CALL     : 55 A5 55 5A A5 55
+  EMERGENCY: 55 A5 55 5A 5A 55
+  TOILET   : 55 A5 55 5A 55 A5
+  RESET    : 55 A5 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 186 | SCODE 00100101
+  CALL     : 55 A5 5A 5A A5 55
+  EMERGENCY: 55 A5 5A 5A 5A 55
+  TOILET   : 55 A5 5A 5A 55 A5
+  RESET    : 55 A5 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 187 | SCODE 00101001
+  CALL     : 55 A5 A5 5A A5 55
+  EMERGENCY: 55 A5 A5 5A 5A 55
+  TOILET   : 55 A5 A5 5A 55 A5
+  RESET    : 55 A5 A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 188 | SCODE 00101101
+  CALL     : 55 A5 AA 5A A5 55
+  EMERGENCY: 55 A5 AA 5A 5A 55
+  TOILET   : 55 A5 AA 5A 55 A5
+  RESET    : 55 A5 AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 189 | SCODE 00110001
+  CALL     : 55 AA 55 5A A5 55
+  EMERGENCY: 55 AA 55 5A 5A 55
+  TOILET   : 55 AA 55 5A 55 A5
+  RESET    : 55 AA 55 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 190 | SCODE 00110101
+  CALL     : 55 AA 5A 5A A5 55
+  EMERGENCY: 55 AA 5A 5A 5A 55
+  TOILET   : 55 AA 5A 5A 55 A5
+  RESET    : 55 AA 5A 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 191 | SCODE 00111001
+  CALL     : 55 AA A5 5A A5 55
+  EMERGENCY: 55 AA A5 5A 5A 55
+  TOILET   : 55 AA A5 5A 55 A5
+  RESET    : 55 AA A5 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 192 | SCODE 00111101
+  CALL     : 55 AA AA 5A A5 55
+  EMERGENCY: 55 AA AA 5A 5A 55
+  TOILET   : 55 AA AA 5A 55 A5
+  RESET    : 55 AA AA 5A 55 5A
+------------------------------------------------------------------------------
+SERIES 193 | SCODE 11000000
+  CALL     : AA 55 55 55 A5 55
+  EMERGENCY: AA 55 55 55 5A 55
+  TOILET   : AA 55 55 55 55 A5
+  RESET    : AA 55 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 194 | SCODE 11000100
+  CALL     : AA 55 5A 55 A5 55
+  EMERGENCY: AA 55 5A 55 5A 55
+  TOILET   : AA 55 5A 55 55 A5
+  RESET    : AA 55 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 195 | SCODE 11001000
+  CALL     : AA 55 A5 55 A5 55
+  EMERGENCY: AA 55 A5 55 5A 55
+  TOILET   : AA 55 A5 55 55 A5
+  RESET    : AA 55 A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 196 | SCODE 11001100
+  CALL     : AA 55 AA 55 A5 55
+  EMERGENCY: AA 55 AA 55 5A 55
+  TOILET   : AA 55 AA 55 55 A5
+  RESET    : AA 55 AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 197 | SCODE 11010000
+  CALL     : AA 5A 55 55 A5 55
+  EMERGENCY: AA 5A 55 55 5A 55
+  TOILET   : AA 5A 55 55 55 A5
+  RESET    : AA 5A 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 198 | SCODE 11010100
+  CALL     : AA 5A 5A 55 A5 55
+  EMERGENCY: AA 5A 5A 55 5A 55
+  TOILET   : AA 5A 5A 55 55 A5
+  RESET    : AA 5A 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 199 | SCODE 11011000
+  CALL     : AA 5A A5 55 A5 55
+  EMERGENCY: AA 5A A5 55 5A 55
+  TOILET   : AA 5A A5 55 55 A5
+  RESET    : AA 5A A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 200 | SCODE 11011100
+  CALL     : AA 5A AA 55 A5 55
+  EMERGENCY: AA 5A AA 55 5A 55
+  TOILET   : AA 5A AA 55 55 A5
+  RESET    : AA 5A AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 201 | SCODE 11100000
+  CALL     : AA A5 55 55 A5 55
+  EMERGENCY: AA A5 55 55 5A 55
+  TOILET   : AA A5 55 55 55 A5
+  RESET    : AA A5 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 202 | SCODE 11100100
+  CALL     : AA A5 5A 55 A5 55
+  EMERGENCY: AA A5 5A 55 5A 55
+  TOILET   : AA A5 5A 55 55 A5
+  RESET    : AA A5 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 203 | SCODE 11101000
+  CALL     : AA A5 A5 55 A5 55
+  EMERGENCY: AA A5 A5 55 5A 55
+  TOILET   : AA A5 A5 55 55 A5
+  RESET    : AA A5 A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 204 | SCODE 11101100
+  CALL     : AA A5 AA 55 A5 55
+  EMERGENCY: AA A5 AA 55 5A 55
+  TOILET   : AA A5 AA 55 55 A5
+  RESET    : AA A5 AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 205 | SCODE 11110000
+  CALL     : AA AA 55 55 A5 55
+  EMERGENCY: AA AA 55 55 5A 55
+  TOILET   : AA AA 55 55 55 A5
+  RESET    : AA AA 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 206 | SCODE 11110100
+  CALL     : AA AA 5A 55 A5 55
+  EMERGENCY: AA AA 5A 55 5A 55
+  TOILET   : AA AA 5A 55 55 A5
+  RESET    : AA AA 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 207 | SCODE 11111000
+  CALL     : AA AA A5 55 A5 55
+  EMERGENCY: AA AA A5 55 5A 55
+  TOILET   : AA AA A5 55 55 A5
+  RESET    : AA AA A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 208 | SCODE 11111100
+  CALL     : AA AA AA 55 A5 55
+  EMERGENCY: AA AA AA 55 5A 55
+  TOILET   : AA AA AA 55 55 A5
+  RESET    : AA AA AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 209 | SCODE 10000000
+  CALL     : A5 55 55 55 A5 55
+  EMERGENCY: A5 55 55 55 5A 55
+  TOILET   : A5 55 55 55 55 A5
+  RESET    : A5 55 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 210 | SCODE 10000100
+  CALL     : A5 55 5A 55 A5 55
+  EMERGENCY: A5 55 5A 55 5A 55
+  TOILET   : A5 55 5A 55 55 A5
+  RESET    : A5 55 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 211 | SCODE 10001000
+  CALL     : A5 55 A5 55 A5 55
+  EMERGENCY: A5 55 A5 55 5A 55
+  TOILET   : A5 55 A5 55 55 A5
+  RESET    : A5 55 A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 212 | SCODE 10001100
+  CALL     : A5 55 AA 55 A5 55
+  EMERGENCY: A5 55 AA 55 5A 55
+  TOILET   : A5 55 AA 55 55 A5
+  RESET    : A5 55 AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 213 | SCODE 10010000
+  CALL     : A5 5A 55 55 A5 55
+  EMERGENCY: A5 5A 55 55 5A 55
+  TOILET   : A5 5A 55 55 55 A5
+  RESET    : A5 5A 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 214 | SCODE 10010100
+  CALL     : A5 5A 5A 55 A5 55
+  EMERGENCY: A5 5A 5A 55 5A 55
+  TOILET   : A5 5A 5A 55 55 A5
+  RESET    : A5 5A 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 215 | SCODE 10011000
+  CALL     : A5 5A A5 55 A5 55
+  EMERGENCY: A5 5A A5 55 5A 55
+  TOILET   : A5 5A A5 55 55 A5
+  RESET    : A5 5A A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 216 | SCODE 10011100
+  CALL     : A5 5A AA 55 A5 55
+  EMERGENCY: A5 5A AA 55 5A 55
+  TOILET   : A5 5A AA 55 55 A5
+  RESET    : A5 5A AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 217 | SCODE 10100000
+  CALL     : A5 A5 55 55 A5 55
+  EMERGENCY: A5 A5 55 55 5A 55
+  TOILET   : A5 A5 55 55 55 A5
+  RESET    : A5 A5 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 218 | SCODE 10100100
+  CALL     : A5 A5 5A 55 A5 55
+  EMERGENCY: A5 A5 5A 55 5A 55
+  TOILET   : A5 A5 5A 55 55 A5
+  RESET    : A5 A5 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 219 | SCODE 10101000
+  CALL     : A5 A5 A5 55 A5 55
+  EMERGENCY: A5 A5 A5 55 5A 55
+  TOILET   : A5 A5 A5 55 55 A5
+  RESET    : A5 A5 A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 220 | SCODE 10101100
+  CALL     : A5 A5 AA 55 A5 55
+  EMERGENCY: A5 A5 AA 55 5A 55
+  TOILET   : A5 A5 AA 55 55 A5
+  RESET    : A5 A5 AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 221 | SCODE 10110000
+  CALL     : A5 AA 55 55 A5 55
+  EMERGENCY: A5 AA 55 55 5A 55
+  TOILET   : A5 AA 55 55 55 A5
+  RESET    : A5 AA 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 222 | SCODE 10110100
+  CALL     : A5 AA 5A 55 A5 55
+  EMERGENCY: A5 AA 5A 55 5A 55
+  TOILET   : A5 AA 5A 55 55 A5
+  RESET    : A5 AA 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 223 | SCODE 10111000
+  CALL     : A5 AA A5 55 A5 55
+  EMERGENCY: A5 AA A5 55 5A 55
+  TOILET   : A5 AA A5 55 55 A5
+  RESET    : A5 AA A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 224 | SCODE 10111100
+  CALL     : A5 AA AA 55 A5 55
+  EMERGENCY: A5 AA AA 55 5A 55
+  TOILET   : A5 AA AA 55 55 A5
+  RESET    : A5 AA AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 225 | SCODE 01000000
+  CALL     : 5A 55 55 55 A5 55
+  EMERGENCY: 5A 55 55 55 5A 55
+  TOILET   : 5A 55 55 55 55 A5
+  RESET    : 5A 55 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 226 | SCODE 01000100
+  CALL     : 5A 55 5A 55 A5 55
+  EMERGENCY: 5A 55 5A 55 5A 55
+  TOILET   : 5A 55 5A 55 55 A5
+  RESET    : 5A 55 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 227 | SCODE 01001000
+  CALL     : 5A 55 A5 55 A5 55
+  EMERGENCY: 5A 55 A5 55 5A 55
+  TOILET   : 5A 55 A5 55 55 A5
+  RESET    : 5A 55 A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 228 | SCODE 01001100
+  CALL     : 5A 55 AA 55 A5 55
+  EMERGENCY: 5A 55 AA 55 5A 55
+  TOILET   : 5A 55 AA 55 55 A5
+  RESET    : 5A 55 AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 229 | SCODE 01010000
+  CALL     : 5A 5A 55 55 A5 55
+  EMERGENCY: 5A 5A 55 55 5A 55
+  TOILET   : 5A 5A 55 55 55 A5
+  RESET    : 5A 5A 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 230 | SCODE 01010100
+  CALL     : 5A 5A 5A 55 A5 55
+  EMERGENCY: 5A 5A 5A 55 5A 55
+  TOILET   : 5A 5A 5A 55 55 A5
+  RESET    : 5A 5A 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 231 | SCODE 01011000
+  CALL     : 5A 5A A5 55 A5 55
+  EMERGENCY: 5A 5A A5 55 5A 55
+  TOILET   : 5A 5A A5 55 55 A5
+  RESET    : 5A 5A A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 232 | SCODE 01011100
+  CALL     : 5A 5A AA 55 A5 55
+  EMERGENCY: 5A 5A AA 55 5A 55
+  TOILET   : 5A 5A AA 55 55 A5
+  RESET    : 5A 5A AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 233 | SCODE 01100000
+  CALL     : 5A A5 55 55 A5 55
+  EMERGENCY: 5A A5 55 55 5A 55
+  TOILET   : 5A A5 55 55 55 A5
+  RESET    : 5A A5 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 234 | SCODE 01100100
+  CALL     : 5A A5 5A 55 A5 55
+  EMERGENCY: 5A A5 5A 55 5A 55
+  TOILET   : 5A A5 5A 55 55 A5
+  RESET    : 5A A5 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 235 | SCODE 01101000
+  CALL     : 5A A5 A5 55 A5 55
+  EMERGENCY: 5A A5 A5 55 5A 55
+  TOILET   : 5A A5 A5 55 55 A5
+  RESET    : 5A A5 A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 236 | SCODE 01101100
+  CALL     : 5A A5 AA 55 A5 55
+  EMERGENCY: 5A A5 AA 55 5A 55
+  TOILET   : 5A A5 AA 55 55 A5
+  RESET    : 5A A5 AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 237 | SCODE 01110000
+  CALL     : 5A AA 55 55 A5 55
+  EMERGENCY: 5A AA 55 55 5A 55
+  TOILET   : 5A AA 55 55 55 A5
+  RESET    : 5A AA 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 238 | SCODE 01110100
+  CALL     : 5A AA 5A 55 A5 55
+  EMERGENCY: 5A AA 5A 55 5A 55
+  TOILET   : 5A AA 5A 55 55 A5
+  RESET    : 5A AA 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 239 | SCODE 01111000
+  CALL     : 5A AA A5 55 A5 55
+  EMERGENCY: 5A AA A5 55 5A 55
+  TOILET   : 5A AA A5 55 55 A5
+  RESET    : 5A AA A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 240 | SCODE 01111100
+  CALL     : 5A AA AA 55 A5 55
+  EMERGENCY: 5A AA AA 55 5A 55
+  TOILET   : 5A AA AA 55 55 A5
+  RESET    : 5A AA AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 241 | SCODE 00000000
+  CALL     : 55 55 55 55 A5 55
+  EMERGENCY: 55 55 55 55 5A 55
+  TOILET   : 55 55 55 55 55 A5
+  RESET    : 55 55 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 242 | SCODE 00000100
+  CALL     : 55 55 5A 55 A5 55
+  EMERGENCY: 55 55 5A 55 5A 55
+  TOILET   : 55 55 5A 55 55 A5
+  RESET    : 55 55 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 243 | SCODE 00001000
+  CALL     : 55 55 A5 55 A5 55
+  EMERGENCY: 55 55 A5 55 5A 55
+  TOILET   : 55 55 A5 55 55 A5
+  RESET    : 55 55 A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 244 | SCODE 00001100
+  CALL     : 55 55 AA 55 A5 55
+  EMERGENCY: 55 55 AA 55 5A 55
+  TOILET   : 55 55 AA 55 55 A5
+  RESET    : 55 55 AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 245 | SCODE 00010000
+  CALL     : 55 5A 55 55 A5 55
+  EMERGENCY: 55 5A 55 55 5A 55
+  TOILET   : 55 5A 55 55 55 A5
+  RESET    : 55 5A 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 246 | SCODE 00010100
+  CALL     : 55 5A 5A 55 A5 55
+  EMERGENCY: 55 5A 5A 55 5A 55
+  TOILET   : 55 5A 5A 55 55 A5
+  RESET    : 55 5A 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 247 | SCODE 00011000
+  CALL     : 55 5A A5 55 A5 55
+  EMERGENCY: 55 5A A5 55 5A 55
+  TOILET   : 55 5A A5 55 55 A5
+  RESET    : 55 5A A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 248 | SCODE 00011100
+  CALL     : 55 5A AA 55 A5 55
+  EMERGENCY: 55 5A AA 55 5A 55
+  TOILET   : 55 5A AA 55 55 A5
+  RESET    : 55 5A AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 249 | SCODE 00100000
+  CALL     : 55 A5 55 55 A5 55
+  EMERGENCY: 55 A5 55 55 5A 55
+  TOILET   : 55 A5 55 55 55 A5
+  RESET    : 55 A5 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 250 | SCODE 00100100
+  CALL     : 55 A5 5A 55 A5 55
+  EMERGENCY: 55 A5 5A 55 5A 55
+  TOILET   : 55 A5 5A 55 55 A5
+  RESET    : 55 A5 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 251 | SCODE 00101000
+  CALL     : 55 A5 A5 55 A5 55
+  EMERGENCY: 55 A5 A5 55 5A 55
+  TOILET   : 55 A5 A5 55 55 A5
+  RESET    : 55 A5 A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 252 | SCODE 00101100
+  CALL     : 55 A5 AA 55 A5 55
+  EMERGENCY: 55 A5 AA 55 5A 55
+  TOILET   : 55 A5 AA 55 55 A5
+  RESET    : 55 A5 AA 55 55 5A
+------------------------------------------------------------------------------
+SERIES 253 | SCODE 00110000
+  CALL     : 55 AA 55 55 A5 55
+  EMERGENCY: 55 AA 55 55 5A 55
+  TOILET   : 55 AA 55 55 55 A5
+  RESET    : 55 AA 55 55 55 5A
+------------------------------------------------------------------------------
+SERIES 254 | SCODE 00110100
+  CALL     : 55 AA 5A 55 A5 55
+  EMERGENCY: 55 AA 5A 55 5A 55
+  TOILET   : 55 AA 5A 55 55 A5
+  RESET    : 55 AA 5A 55 55 5A
+------------------------------------------------------------------------------
+SERIES 255 | SCODE 00111000
+  CALL     : 55 AA A5 55 A5 55
+  EMERGENCY: 55 AA A5 55 5A 55
+  TOILET   : 55 AA A5 55 55 A5
+  RESET    : 55 AA A5 55 55 5A
+------------------------------------------------------------------------------
+SERIES 256 | SCODE 00111100
+  CALL     : 55 AA AA 55 A5 55
+  EMERGENCY: 55 AA AA 55 5A 55
+  TOILET   : 55 AA AA 55 55 A5
+  RESET    : 55 AA AA 55 55 5A
+------------------------------------------------------------------------------

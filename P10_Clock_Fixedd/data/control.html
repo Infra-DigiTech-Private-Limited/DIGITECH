@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f6f9">
+<title>P10 Clock — Control</title>
+<style>
+  :root{
+    --bg:#f4f6f9;--card:#fff;--border:#e3e7ee;--text:#1c2230;--muted:#6b7280;
+    --accent:#2f6fed;--accent-soft:#eaf1ff;--ok:#1f9d63;--ok-soft:#e7f7ee;
+    --danger:#d1453b;--danger-soft:#fdebea;--warn:#c9860e;--warn-soft:#fdf3e2;
+    --radius:14px;--shadow:0 1px 3px rgba(20,20,40,.05);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+  header{max-width:720px;margin:0 auto;padding:24px 20px 8px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+  h1{font-size:23px;font-weight:650;margin:0 0 4px}.sub{font-size:13px;color:var(--muted);margin:0}
+  a.back{font-size:13px;color:var(--accent);text-decoration:none;padding:8px 10px;border-radius:8px;background:var(--accent-soft);white-space:nowrap}
+  .wrap{max-width:720px;margin:0 auto;padding:16px 20px 28px;display:flex;flex-direction:column;gap:16px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+  .card h2{font-size:15px;margin:0 0 14px;font-weight:650;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .mode-badge{font-size:11px;font-weight:650;padding:5px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+  .display{background:#111623;border-radius:11px;padding:20px;text-align:center;margin-bottom:16px;min-height:92px;display:flex;flex-direction:column;justify-content:center}
+  .display .time{font-family:"Courier New",monospace;font-size:34px;color:#ff5b3d;letter-spacing:2px;line-height:1.15}
+  .display .lab{color:#9aa4ba;font-size:12px;margin-top:7px}
+  .row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:11px 0;border-top:1px solid var(--border)}
+  .row:first-of-type{border-top:none}.row label{font-size:14px}.hint{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.45}
+  input[type=text],input[type=password],input[type=number],textarea{width:100%;padding:10px 11px;border:1px solid var(--border);border-radius:9px;font:inherit;color:var(--text);background:#fff;outline:none}
+  input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,111,237,.11)}
+  textarea{min-height:82px;resize:vertical}.field{display:flex;flex-direction:column;gap:6px;margin-top:12px}.field>label{font-size:13px;font-weight:600}
+  input[type=range]{width:220px;max-width:48vw;accent-color:var(--accent)}
+  .segmented{display:flex;gap:7px}.segmented button{border:1px solid var(--border);background:#fff;color:var(--text);border-radius:9px;padding:9px 13px;font-size:13px;cursor:pointer}
+  .segmented button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .segments{display:flex;justify-content:center;gap:12px;margin:10px 0 18px}.segment{width:84px}.segment input{text-align:center;font-size:20px;padding:10px 5px}.segment .tiny{text-align:center;font-size:11px;color:var(--muted);margin-top:4px}
+  .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 16px}.quick button{padding:10px 4px;border-radius:9px;border:1px solid var(--border);background:#fff;font-size:13px;cursor:pointer}
+  .quick button:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .btnrow{display:flex;gap:9px;flex-wrap:wrap}.btn{border:none;border-radius:10px;padding:11px 16px;font-size:14px;font-weight:650;cursor:pointer;min-width:105px}
+  .btn.primary{background:var(--accent);color:#fff}.btn.success{background:var(--ok);color:#fff}.btn.danger{background:var(--danger);color:#fff}.btn.ghost{background:#fff;border:1px solid var(--border);color:var(--text)}
+  .btn:disabled{opacity:.55;cursor:not-allowed}.btn:active:not(:disabled){transform:scale(.985)}
+  .status-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.stat{background:var(--accent-soft);border-radius:10px;padding:12px;min-height:68px}.stat .val{font-size:16px;font-weight:650;overflow-wrap:anywhere}.stat .lab{font-size:11px;color:var(--muted);margin-top:3px}
+  .notice{display:none;border-radius:10px;padding:11px 13px;font-size:13px;line-height:1.4}.notice.show{display:block}.notice.ok{background:var(--ok-soft);color:#167348}.notice.error{background:var(--danger-soft);color:#a42d25}.notice.warn{background:var(--warn-soft);color:#8c5d0c}
+  .connection{border-radius:10px;padding:10px 13px;font-size:13px;line-height:1.4}.connection.ok{background:var(--ok-soft);color:#167348}.connection.warn{background:var(--warn-soft);color:#8c5d0c}.connection.error{background:var(--danger-soft);color:#a42d25}
+  .empty{padding:18px;border:1px dashed var(--border);border-radius:10px;text-align:center;color:var(--muted);font-size:13px}
+  .mode-panel{display:none}.mode-panel.active{display:block}
+  footer{max-width:720px;margin:0 auto 24px;padding:14px 20px 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:11px;letter-spacing:.15px}
+  @media(max-width:560px){.row{align-items:flex-start;flex-direction:column}.row .segmented{width:100%}.segmented button{flex:1}.segments{gap:7px}.segment{width:31%}.status-grid{grid-template-columns:1fr}.quick{grid-template-columns:repeat(2,1fr)}input[type=range]{width:100%;max-width:none}.btn{flex:1}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Control</h1><p class="sub">Live operation and bottom-row controls</p></div>
+</header>
+
+<main class="wrap">
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <div id="linkState" class="connection warn" role="status">Connecting to the clock…</div>
+
+  <section class="card">
+    <h2>Display controls</h2>
+    <div class="row">
+      <div><label for="brightness">Brightness</label><div class="hint" id="brightVal">60%</div></div>
+      <input type="range" id="brightness" min="5" max="100" value="60">
+    </div>
+    <div class="row">
+      <div><label>Clock format</label><div class="hint">Changes the top clock immediately</div></div>
+      <div class="segmented" aria-label="Clock format">
+        <button type="button" id="format12">12 hour</button>
+        <button type="button" id="format24">24 hour</button>
+      </div>
+    </div>
+    <div class="row">
+      <div><label>Identify this panel</label><div class="hint">Flashes "PANEL TEST" for 5 seconds — handy when several units are installed together.</div></div>
+      <button class="btn ghost" id="identifyBtn" type="button" style="min-width:0">Flash test pattern</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span>Bottom row</span><span class="mode-badge" id="bottomModeName">Loading…</span></h2>
+
+    <div id="modeOff" class="mode-panel">
+      <div class="empty">The bottom row is disabled in Settings. No bottom-row controls are shown.</div>
+    </div>
+
+    <div id="modeTimer" class="mode-panel">
+      <div id="timerTypePicker" class="segmented" style="display:none;justify-content:center;margin-bottom:14px">
+        <button type="button" id="pickCountdown">Countdown</button>
+        <button type="button" id="pickCountup">Count up</button>
+      </div>
+      <p class="hint" style="margin:0 0 14px">Timer values are shown only on the physical P10 display. This page sends commands and reports the timer state without duplicating a live counter.</p>
+      <div id="countdownSetup">
+        <div class="segments">
+          <div class="segment"><input type="number" id="hh" min="0" max="99" value="0"><div class="tiny">hours</div></div>
+          <div class="segment"><input type="number" id="mm" min="0" max="59" value="5"><div class="tiny">minutes</div></div>
+          <div class="segment"><input type="number" id="ss" min="0" max="59" value="0"><div class="tiny">seconds</div></div>
+        </div>
+        <div class="quick">
+          <button type="button" data-seconds="60">1 min</button>
+          <button type="button" data-seconds="300">5 min</button>
+          <button type="button" data-seconds="600">10 min</button>
+          <button type="button" data-seconds="1800">30 min</button>
+        </div>
+      </div>
+      <div class="btnrow">
+        <button class="btn success" id="startBtn" type="button">Start</button>
+        <button class="btn ghost" id="stopBtn" type="button">Pause</button>
+        <button class="btn danger" id="resetBtn" type="button">Reset</button>
+      </div>
+    </div>
+
+    <div id="modeDate" class="mode-panel">
+      <div class="empty">Date is displayed automatically from the active GPS, NTP, or RTC time source.</div>
+    </div>
+
+    <div id="modeDays" class="mode-panel">
+      <div class="field"><label for="daysLeft">DAYS LEFT</label><input type="number" id="daysLeft" min="0" max="9999" value="0"></div>
+      <p class="hint">Enter the number that should appear on the bottom row as “DAYS LEFT”.</p>
+      <div class="btnrow"><button class="btn primary" id="applyDays" type="button">Apply DAYS LEFT</button></div>
+    </div>
+
+    <div id="modeScroll" class="mode-panel">
+      <div class="field"><label for="scrollText">Scrolling text</label><textarea id="scrollText" maxlength="127" placeholder="WELCOME TO INFRA DIGITECH"></textarea></div>
+      <div class="row">
+        <div><label for="scrollSpeed">Scroll speed</label><div class="hint" id="speedVal">Medium</div></div>
+        <input type="range" id="scrollSpeed" min="20" max="250" step="5" value="80">
+      </div>
+      <div class="btnrow"><button class="btn primary" id="applyScroll" type="button">Apply scroll</button></div>
+    </div>
+
+  </section>
+
+  <section class="card">
+    <h2>Connect Wi-Fi</h2>
+    <div class="btnrow" style="margin-bottom:12px"><button class="btn ghost" id="scanBtn" type="button">Scan for networks</button></div>
+    <div id="scanResults" class="hint" style="display:none;margin-bottom:8px"></div>
+    <div class="field"><label for="ssid">Network name</label><input type="text" id="ssid" maxlength="32" autocomplete="username" placeholder="Wi-Fi SSID"></div>
+    <div class="field"><label for="pass">Password</label><input type="password" id="pass" maxlength="64" autocomplete="current-password" placeholder="Leave blank to keep current password"></div>
+    <p class="hint">The ESP32 setup hotspot remains active after station Wi-Fi connects.</p>
+    <div class="btnrow"><button class="btn primary" id="wifiBtn" type="button">Connect / update</button></div>
+  </section>
+
+  <section class="card">
+    <h2><span>Live status</span><span class="mode-badge" id="fwVersion"></span></h2>
+    <div class="status-grid">
+      <div class="stat"><div class="val" id="stSource">—</div><div class="lab">Time source</div></div>
+      <div class="stat"><div class="val" id="stTimer">—</div><div class="lab">Timer state</div></div>
+      <div class="stat"><div class="val" id="stWifi">—</div><div class="lab">Station Wi-Fi</div></div>
+      <div class="stat"><div class="val" id="stWifiDetail">—</div><div class="lab">Wi-Fi connection detail</div></div>
+      <div class="stat"><div class="val" id="stAp">—</div><div class="lab">Setup hotspot</div></div>
+      <div class="stat"><div class="val" id="stLastSeen">—</div><div class="lab">Device sync</div></div>
+      <div class="stat"><div class="val" id="stBuzzer">—</div><div class="lab">Countdown buzzer (GPIO 11)</div></div>
+    </div>
+    <div class="btnrow" style="margin-top:14px"><button class="btn danger" id="rebootBtn" type="button">Reboot device</button></div>
+  </section>
+</main>
+
+<footer>Developed by Infra Digitech Pvt Ltd.</footer>
+
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const MODE_NAMES = ['Off','Countdown','Count up','Date','Scroll text','Removed','Countdown & Count up','DAYS LEFT'];
+let settings = null;
+let bottomMode = 0;
+let brightnessTimer = null;
+let wsRetry = 1000;
+let lastStatus = null;
+let selectedTimerCountdown = true;
+let countdownDirty = true;
+let countdownConfigured = false;
+let lastStatusAt = 0;
+let statusRequestBusy = false;
+let wsSocket = null;
+
+function notify(message, type='ok'){
+  const el = $('notice');
+  el.textContent = message;
+  el.className = `notice show ${type}`;
+  clearTimeout(notify.timer);
+  notify.timer = setTimeout(()=>{ el.className = 'notice'; }, 3500);
+}
+
+async function fetchJson(url, options={}){
+  const controller = new AbortController();
+  const timeoutMs = options.timeoutMs || 10000;
+  const timeout = setTimeout(()=>controller.abort(), timeoutMs);
+  try{
+    const fetchOptions = {...options, signal:controller.signal};
+    delete fetchOptions.timeoutMs;
+    const response = await fetch(url, fetchOptions);
+    let data = {};
+    try { data = await response.json(); } catch (_) {}
+    if(!response.ok){
+      const err = new Error(data.error || `Request failed (${response.status})`);
+      err.status = response.status;
+      throw err;
+    }
+    return data;
+  }catch(err){
+    if(err.name==='AbortError') throw new Error('The clock did not respond in time. Check the setup hotspot or network.');
+    throw err;
+  }finally{ clearTimeout(timeout); }
+}
+
+// The device optionally requires an "X-Admin-Pin" header (set in Settings).
+// We keep it in localStorage on this browser so it doesn't need re-entering
+// on every visit, and prompt for it the first time a change is rejected.
+function getPin(){ return localStorage.getItem('p10AdminPin') || ''; }
+function setPin(pin){ if(pin) localStorage.setItem('p10AdminPin', pin); else localStorage.removeItem('p10AdminPin'); }
+
+async function postJsonRaw(url, body, extraHeaders={}){
+  const headers = {'Content-Type':'application/json', ...extraHeaders};
+  const pin = getPin();
+  if(pin) headers['X-Admin-Pin'] = pin;
+  return fetchJson(url, {method:'POST', headers, body:JSON.stringify(body)});
+}
+
+async function postJson(url, body){
+  try{
+    return await postJsonRaw(url, body);
+  }catch(err){
+    if(err.status === 401){
+      const entered = window.prompt('This device requires an admin PIN to make changes:');
+      if(entered){
+        setPin(entered);
+        return await postJsonRaw(url, body);
+      }
+    }
+    throw err;
+  }
+}
+
+async function getJson(url){
+  const headers = {};
+  const pin = getPin();
+  if(pin) headers['X-Admin-Pin'] = pin;
+  return fetchJson(url, {headers});
+}
+
+function setLinkState(type, message){
+  const el = $('linkState');
+  el.className = `connection ${type}`;
+  el.textContent = message;
+}
+function delay(ms){ return new Promise(resolve=>setTimeout(resolve,ms)); }
+function pad(n){ return String(Math.max(0, Number(n)||0)).padStart(2,'0'); }
+function clampInput(id, min, max){
+  const input = $(id);
+  const value = Math.min(max, Math.max(min, Number(input.value)||0));
+  input.value = value;
+  return value;
+}
+function durationSeconds(){ return clampInput('hh',0,99)*3600 + clampInput('mm',0,59)*60 + clampInput('ss',0,59); }
+function setDuration(total){
+  const value = Math.max(0, Math.min(359999, Number(total)||0));
+  $('hh').value = Math.floor(value/3600);
+  $('mm').value = Math.floor((value%3600)/60);
+  $('ss').value = value%60;
+}
+function updateTimerTypeUi(){
+  $('pickCountdown').classList.toggle('active', selectedTimerCountdown);
+  $('pickCountup').classList.toggle('active', !selectedTimerCountdown);
+  $('countdownSetup').style.display = selectedTimerCountdown ? 'block' : 'none';
+}
+
+function speedLabel(ms){
+  if(ms <= 55) return `Fast · ${ms} ms/step`;
+  if(ms <= 115) return `Medium · ${ms} ms/step`;
+  return `Slow · ${ms} ms/step`;
+}
+function setFormatButtons(use24h){
+  $('format24').classList.toggle('active', Boolean(use24h));
+  $('format12').classList.toggle('active', !use24h);
+}
+
+function showBottomMode(mode){
+  bottomMode = Number(mode);
+  $('bottomModeName').textContent = MODE_NAMES[bottomMode] || 'Unknown';
+  document.querySelectorAll('.mode-panel').forEach(el=>el.classList.remove('active'));
+  const target = (bottomMode===0||bottomMode===5)?'modeOff':(bottomMode===1||bottomMode===2||bottomMode===6)?'modeTimer':bottomMode===3?'modeDate':bottomMode===4?'modeScroll':'modeDays';
+  $(target).classList.add('active');
+  if(bottomMode===1 || bottomMode===2 || bottomMode===6){
+    if(bottomMode===1) selectedTimerCountdown = true;
+    if(bottomMode===2) selectedTimerCountdown = false;
+    $('timerTypePicker').style.display = bottomMode===6 ? 'flex' : 'none';
+    updateTimerTypeUi();
+  }
+}
+
+async function loadSettings(){
+  settings = await getJson('/api/settings');
+  $('brightness').value = settings.brightness;
+  $('brightVal').textContent = `${settings.brightness}%`;
+  setFormatButtons(settings.use24h);
+  $('ssid').value = settings.ssid || '';
+  $('scrollText').value = settings.scrollText || '';
+  $('scrollSpeed').value = settings.scrollSpeedMs || 80;
+  $('daysLeft').value = Number(settings.daysLeft) || 0;
+  $('speedVal').textContent = speedLabel(Number($('scrollSpeed').value));
+  showBottomMode(settings.bottomMode);
+  $('fwVersion').textContent = settings.firmwareVersion ? `v${settings.firmwareVersion}` : '';
+}
+
+let brightnessEditing = false;
+$('brightness').addEventListener('pointerdown', ()=>{ brightnessEditing = true; });
+$('brightness').addEventListener('pointerup', ()=>{ setTimeout(()=>{ brightnessEditing = false; }, 800); });
+$('brightness').addEventListener('input', e=>{
+  const value = Number(e.target.value);
+  $('brightVal').textContent = `${value}%`;
+  clearTimeout(brightnessTimer);
+  brightnessTimer = setTimeout(async()=>{
+    try { await postJson('/api/settings',{brightness:value}); }
+    catch(err){ notify(err.message,'error'); }
+  },250);
+});
+
+async function changeFormat(use24h){
+  setFormatButtons(use24h);
+  try { await postJson('/api/settings',{use24h}); }
+  catch(err){ notify(err.message,'error'); setFormatButtons(!use24h); }
+}
+$('format12').addEventListener('click',()=>changeFormat(false));
+$('format24').addEventListener('click',()=>changeFormat(true));
+
+for(const button of document.querySelectorAll('.quick button')){
+  button.addEventListener('click',()=>{ setDuration(Number(button.dataset.seconds)); countdownDirty=true; });
+}
+
+async function refreshStatus(){
+  if(statusRequestBusy) return;
+  statusRequestBusy = true;
+  try{ updateStatus(await getJson('/api/status')); }
+  finally{ statusRequestBusy = false; }
+}
+
+async function timerAction(action){
+  const buttons = [$('startBtn'),$('stopBtn'),$('resetBtn')];
+  buttons.forEach(b=>b.disabled=true);
+  try {
+    if(action==='start' && selectedTimerCountdown){
+      const seconds = durationSeconds();
+      // Only program a new duration when the user actually changed it, or when
+      // no countdown has ever been configured. A paused countdown must receive
+      // only the `start` command so the firmware resumes elapsedBeforeStartMs.
+      if(countdownDirty || !countdownConfigured){
+        if(seconds<=0) throw new Error('Set a countdown duration greater than zero.');
+        await postJson('/api/timer',{action:'setCountdown',seconds});
+        countdownDirty=false;
+        countdownConfigured=true;
+      }
+    }
+    await postJson('/api/timer',{action});
+    if(action==='reset'){ countdownDirty = selectedTimerCountdown; countdownConfigured = false; }
+    notify(action==='start'?'Timer started.':action==='stop'?'Timer paused.':'Timer reset.');
+    await refreshStatus();
+  } catch(err){ notify(err.message,'error'); }
+  finally{ buttons.forEach(b=>b.disabled=false); }
+}
+$('startBtn').addEventListener('click',()=>timerAction('start'));
+$('stopBtn').addEventListener('click',()=>timerAction('stop'));
+$('resetBtn').addEventListener('click',()=>timerAction('reset'));
+['hh','mm','ss'].forEach(id=>$(id).addEventListener('input',()=>{ countdownDirty=true; }));
+$('pickCountdown').addEventListener('click',async()=>{ try{ await postJson('/api/timer',{action:'selectCountdown'}); selectedTimerCountdown=true; countdownDirty=true; countdownConfigured=false; updateTimerTypeUi(); }catch(err){ notify(err.message,'error'); } });
+$('pickCountup').addEventListener('click',async()=>{ try{ await postJson('/api/timer',{action:'selectCountup'}); selectedTimerCountdown=false; countdownDirty=false; updateTimerTypeUi(); }catch(err){ notify(err.message,'error'); } });
+
+$('scrollSpeed').addEventListener('input',e=>{ $('speedVal').textContent = speedLabel(Number(e.target.value)); });
+$('applyScroll').addEventListener('click',async()=>{
+  try{
+    await postJson('/api/settings',{scrollText:$('scrollText').value.trim(),scrollSpeedMs:Number($('scrollSpeed').value)});
+    notify('Scrolling text updated.');
+    await refreshStatus();
+  }catch(err){ notify(err.message,'error'); }
+});
+
+$('applyDays').addEventListener('click',async()=>{
+  const button=$('applyDays');
+  button.disabled=true;
+  try{
+    const days=Math.min(9999,Math.max(0,Number($('daysLeft').value)||0));
+    $('daysLeft').value=days;
+    await postJson('/api/settings',{daysLeft:days});
+    notify(`DAYS LEFT updated to ${days}.`);
+    await refreshStatus();
+  }catch(err){ notify(err.message,'error'); }
+  finally{ button.disabled=false; }
+});
+
+$('identifyBtn').addEventListener('click', async()=>{
+  const button = $('identifyBtn');
+  button.disabled = true;
+  try{ await postJson('/api/identify', {}); notify('Flashing the test pattern now — check the panel.'); }
+  catch(err){ notify(err.message,'error'); }
+  finally{ setTimeout(()=>{ button.disabled = false; }, 5000); }
+});
+
+$('scanBtn').addEventListener('click', async()=>{
+  const button = $('scanBtn'); const results = $('scanResults');
+  button.disabled = true; button.textContent = 'Scanning…';
+  results.style.display = 'block'; results.textContent = 'Starting a background Wi-Fi scan…';
+  try{
+    let data = null;
+    for(let attempt=0; attempt<20; attempt++){
+      data = await getJson('/api/wifi/scan');
+      if(!data.scanning) break;
+      results.textContent = `Scanning nearby networks${'.'.repeat((attempt%3)+1)}`;
+      await delay(600);
+    }
+    if(!data || data.scanning) throw new Error('Wi-Fi scan is taking longer than expected. Try again.');
+    const networks = (data.networks || []).slice().sort((a,b)=>b.rssi-a.rssi);
+    if(!networks.length){ results.textContent = 'No networks found. Move closer to the router and scan again.'; }
+    else{
+      results.innerHTML = '';
+      for(const n of networks){
+        const row = document.createElement('div');
+        row.style.cssText = 'padding:7px 0;cursor:pointer;display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--border)';
+        const quality=n.rssi>=-60?'Strong':n.rssi>=-72?'Fair':'Weak';
+        row.innerHTML = `<span>${n.secure?'🔒 ':''}${n.ssid || '(hidden)'}</span><span>${quality} · ${n.rssi} dBm</span>`;
+        row.addEventListener('click', ()=>{ $('ssid').value = n.ssid; $('pass').focus(); });
+        results.appendChild(row);
+      }
+    }
+  }catch(err){ results.textContent = `Scan failed: ${err.message}`; }
+  finally{ button.disabled = false; button.textContent = 'Scan for networks'; }
+});
+
+$('rebootBtn').addEventListener('click', async()=>{
+  if(!window.confirm('Reboot the clock now? The display will go dark for a few seconds.')) return;
+  try{ await postJson('/api/reboot', {}); notify('Rebooting — the page will reconnect automatically.','warn'); }
+  catch(err){ notify(err.message,'error'); }
+});
+
+$('wifiBtn').addEventListener('click',async()=>{
+  const button = $('wifiBtn');
+  button.disabled = true; button.textContent = 'Saving…';
+  try{
+    const body = {ssid:$('ssid').value.trim()};
+    if($('pass').value.length || $('ssid').value.trim() !== ((settings && settings.ssid) || '')) body.pass = $('pass').value;
+    await postJson('/api/settings',body);
+    settings.ssid=body.ssid;
+    $('pass').value = '';
+    notify('Wi-Fi details saved. Checking the actual connection result…','warn');
+    button.textContent='Checking…';
+    for(let i=0;i<22;i++){
+      const status=await getJson('/api/status');
+      updateStatus(status);
+      if(status.staConnected){ notify(`Connected to ${status.wifiConnectedSsid || body.ssid}.`); break; }
+      if(!status.wifiConnecting && ['not_found','connection_failed'].includes(status.wifiState)){
+        notify(status.wifiMessage || 'Wi-Fi connection failed.','error'); break;
+      }
+      if(i===21) notify(status.wifiMessage || 'Still not connected. The clock will continue retrying.','warn');
+      await delay(900);
+    }
+  }catch(err){ notify(err.message,'error'); }
+  finally{ button.disabled=false; button.textContent='Connect / update'; }
+});
+
+function updateStatus(d){
+  lastStatus = d;
+  lastStatusAt = Date.now();
+  setLinkState('ok', `Connected to clock · live sync active · revision ${d.revision ?? '—'}`);
+  if(Number(d.bottomMode)!==bottomMode) showBottomMode(d.bottomMode);
+  if(bottomMode===6 && d.timerCountdown!==undefined && Boolean(d.timerCountdown)!==selectedTimerCountdown){ selectedTimerCountdown=Boolean(d.timerCountdown); updateTimerTypeUi(); }
+  if(!brightnessEditing && d.brightness!==undefined && Number(d.brightness)!==Number($('brightness').value)){
+    $('brightness').value = d.brightness;
+    $('brightVal').textContent = `${d.brightness}%`;
+  }
+  if(d.use24h!==undefined) setFormatButtons(d.use24h);
+  if(d.daysLeft!==undefined && document.activeElement!==$('daysLeft')) $('daysLeft').value=Number(d.daysLeft)||0;
+  if(Boolean(d.timerCountdown) && Number(d.timerBase)>0) countdownConfigured = true;
+  $('stSource').textContent = String(d.timeSourceName || d.timeSource || '—').toUpperCase();
+  const timerType=d.timerCountdown?'Countdown':'Count up';
+  $('stTimer').textContent = `${timerType} · ${d.timerRunning?'Running':(Number(d.timerElapsed)>0?'Paused':'Reset')}`;
+  if(d.staConnected){
+    $('stWifi').textContent = `${d.wifiConnectedSsid || d.wifiTargetSsid || 'Connected'} · ${d.wifiRssi} dBm`;
+  }else if(d.wifiConnecting){
+    $('stWifi').textContent = `Connecting to ${d.wifiTargetSsid || 'network'}…`;
+  }else{
+    $('stWifi').textContent = d.wifiState==='not_configured'?'Not configured':'Not connected';
+  }
+  const retry=Number(d.wifiRetryInSeconds)||0;
+  $('stWifiDetail').textContent = `${d.wifiMessage || d.wifiStatus || '—'}${retry?` · retry in ${retry}s`:''}`;
+  $('stAp').textContent = d.apActive ? `${d.apSsid || 'P10Clock-Setup'} · ${d.apIp || ''}` : 'Inactive';
+  $('stLastSeen').textContent = `Now · ${new Date().toLocaleTimeString()}`;
+  $('stBuzzer').textContent = d.buzzerActive ? 'Alarming' : (d.buzzerEnabled===false ? 'Disabled' : 'Enabled');
+}
+
+function connectWs(){
+  const scheme = location.protocol==='https:'?'wss':'ws';
+  setLinkState('warn','Reconnecting to the clock…');
+  wsSocket = new WebSocket(`${scheme}://${location.host}/ws`);
+  wsSocket.onopen = ()=>{ wsRetry=1000; setLinkState('ok','Connected to clock · synchronizing…'); refreshStatus().catch(()=>{}); };
+  wsSocket.onmessage = event=>{
+    try{ updateStatus(JSON.parse(event.data)); }catch(_){ /* ignore malformed frame */ }
+  };
+  wsSocket.onclose = ()=>{
+    setLinkState('warn',`Clock link interrupted · retrying in ${Math.ceil(wsRetry/1000)}s`);
+    setTimeout(connectWs,wsRetry); wsRetry=Math.min(10000,Math.round(wsRetry*1.6));
+  };
+  wsSocket.onerror = ()=>wsSocket.close();
+}
+
+setInterval(async()=>{
+  if(Date.now()-lastStatusAt<2200) return;
+  try{ await refreshStatus(); }
+  catch(_){ setLinkState('error','Clock is not responding. Connect to the setup hotspot or check the network.'); }
+},2000);
+
+(async()=>{
+  try{ await loadSettings(); connectWs(); await refreshStatus(); }
+  catch(err){ setLinkState('error',`Unable to reach the clock: ${err.message}`); notify(`Unable to load device settings: ${err.message}`,'error'); setTimeout(()=>location.reload(),5000); }
+})();
+</script>
+</body>
+</html>

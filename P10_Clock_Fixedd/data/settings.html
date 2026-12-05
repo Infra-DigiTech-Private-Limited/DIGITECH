@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f6f9">
+<title>P10 Clock — Settings</title>
+<style>
+  :root{--bg:#f4f6f9;--card:#fff;--border:#e3e7ee;--text:#1c2230;--muted:#6b7280;--accent:#2f6fed;--accent-soft:#eaf1ff;--ok:#1f9d63;--ok-soft:#e7f7ee;--warn:#c9860e;--warn-soft:#fdf3e2;--danger:#d1453b;--danger-soft:#fdebea;--radius:14px;--shadow:0 1px 3px rgba(20,20,40,.05)}
+  *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+  header{padding:24px 20px 8px;max-width:800px;margin:0 auto}h1{font-size:23px;font-weight:650;margin:0 0 4px}.sub{color:var(--muted);font-size:14px;margin:0}
+  .wrap{max-width:800px;margin:0 auto;padding:16px 20px 28px;display:flex;flex-direction:column;gap:16px}.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+  .card h2{font-size:15px;margin:0 0 14px;font-weight:650}.row{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:11px 0;border-top:1px solid var(--border)}.row:first-of-type{border-top:none}.row label{font-size:14px}.hint{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.45}
+  select,input[type=text],input[type=password],input[type=number]{padding:9px 10px;border:1px solid var(--border);border-radius:9px;font-size:14px;background:#fff;color:var(--text);min-width:210px;max-width:360px;outline:none}select:focus,input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,111,237,.11)}input[type=range]{width:220px;accent-color:var(--accent)}
+  .switch{position:relative;width:44px;height:25px;flex-shrink:0}.switch input{opacity:0;width:100%;height:100%;position:absolute;margin:0;cursor:pointer;z-index:1}.switch .track{position:absolute;inset:0;background:#cfd6e2;border-radius:13px;transition:.2s}.switch .thumb{position:absolute;top:2px;left:2px;width:21px;height:21px;background:#fff;border-radius:50%;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}.switch input:checked+.track{background:var(--accent)}.switch input:checked~.thumb{transform:translateX(19px)}
+  .status-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.stat{background:var(--accent-soft);border-radius:10px;padding:12px;min-height:68px}.stat .val{font-size:18px;font-weight:650;overflow-wrap:anywhere}.stat .lab{font-size:11px;color:var(--muted);margin-top:3px}
+  .pill{font-size:11px;font-weight:650;padding:4px 9px;border-radius:999px;display:inline-block}.pill.ok{background:var(--ok-soft);color:var(--ok)}.pill.warn{background:var(--warn-soft);color:var(--warn)}
+  .clockmodes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.mode-opt{border:1px solid var(--border);border-radius:10px;padding:11px 7px;text-align:center;font-size:13px;cursor:pointer;background:#fff;user-select:none}.mode-opt.active{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:650}.mode-opt:hover{border-color:var(--accent)}
+  .btn{background:var(--accent);color:#fff;border:none;border-radius:10px;padding:11px 16px;font-size:14px;font-weight:650;cursor:pointer}.btn:hover{opacity:.93}.btn:disabled{opacity:.55;cursor:not-allowed}.btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  .save-bar{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 34%);padding:18px 0 4px;display:flex;justify-content:flex-end;gap:8px}.notice{display:none;border-radius:10px;padding:11px 13px;font-size:13px;line-height:1.4}.notice.show{display:block}.notice.ok{background:var(--ok-soft);color:#167348}.notice.error{background:var(--danger-soft);color:#a42d25}.notice.warn{background:var(--warn-soft);color:#8c5d0c}
+  .connection{border-radius:10px;padding:10px 13px;font-size:13px;line-height:1.4}.connection.ok{background:var(--ok-soft);color:#167348}.connection.warn{background:var(--warn-soft);color:#8c5d0c}.connection.error{background:var(--danger-soft);color:#a42d25}
+  code{background:#f1f3f7;border-radius:5px;padding:2px 5px;font-size:12px}.api-box{background:#f8fafc;border:1px dashed var(--border);border-radius:10px;padding:13px;font-size:12px;color:var(--muted);line-height:1.55}
+  footer{max-width:800px;margin:0 auto 24px;padding:14px 20px 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:11px;letter-spacing:.15px}
+  @media(max-width:620px){.row{align-items:flex-start;flex-direction:column}.row>select,.row>input[type=text],.row>input[type=password],.row>input[type=range]{width:100%;max-width:none;min-width:0}.row>.switch{align-self:flex-end;margin-top:-35px}.status-grid{grid-template-columns:1fr}.clockmodes{grid-template-columns:repeat(2,1fr)}.save-bar .btn{flex:1}}
+</style>
+</head>
+<body>
+<header><h1>P10 matrix clock <span id="fwVersion" style="font-size:12px;font-weight:500;color:var(--muted)"></span></h1><p class="sub">Settings &amp; configuration</p></header>
+<main class="wrap">
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <div id="linkState" class="connection warn" role="status">Connecting to the clock…</div>
+
+  <section class="card">
+    <h2>Status</h2>
+    <div class="status-grid">
+      <div class="stat"><div class="val" id="statTime">--:--:--</div><div class="lab">Current time</div></div>
+      <div class="stat"><div class="val" id="statSource">—</div><div class="lab">Active time source</div></div>
+      <div class="stat"><div class="val" id="statWifi">—</div><div class="lab">Station Wi-Fi</div></div>
+      <div class="stat"><div class="val" id="statAp">—</div><div class="lab">Setup hotspot</div></div>
+      
+      <div class="stat"><div class="val" id="statUptime">—</div><div class="lab">Uptime</div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Clock display</h2>
+    <div class="row"><div><label for="use24h">24-hour format</label><div class="hint">Off displays 12-hour time with AM/PM.</div></div><label class="switch"><input type="checkbox" id="use24h"><span class="track"></span><span class="thumb"></span></label></div>
+    <div class="row"><div><label for="blinkColon">Blinking colon</label><div class="hint">The clock separators blink once per second.</div></div><label class="switch"><input type="checkbox" id="blinkColon"><span class="track"></span><span class="thumb"></span></label></div>
+    <div class="row"><div><label for="timezone">Country / time zone</label><div class="hint">Uses a fixed UTC offset; daylight-saving changes are not automatic.</div></div><select id="timezone"></select></div>
+    <div class="row"><div><label for="brightness">Brightness</label><div class="hint" id="brightVal">60%</div></div><input type="range" id="brightness" min="5" max="100" value="60"></div>
+    <div class="row"><div><label for="topFontStyle">Top-row font</label><div class="hint">All styles are capped at 13 pixels high. Elegant is a centered proportional 12-pixel font; Digital is numerals only.</div></div><select id="topFontStyle"><option value="0">Classic matrix 5×7</option><option value="1">Bold matrix 5×7</option><option value="2">Digital seven-segment (13 px)</option><option value="3">Shadow</option><option value="4">Big wide (13 px)</option><option value="5">Elegant condensed (12 px)</option></select></div>
+    <div class="row"><div><label for="bottomFontStyle">Bottom-row font</label><div class="hint">All styles are capped at 13 pixels high. Elegant is a centered proportional 12-pixel font; Digital is numerals only.</div></div><select id="bottomFontStyle"><option value="0">Classic matrix 5×7</option><option value="1">Bold matrix 5×7</option><option value="2">Digital seven-segment (13 px)</option><option value="3">Shadow</option><option value="4">Big wide (13 px)</option><option value="5">Elegant condensed (12 px)</option></select></div>
+  </section>
+
+  <section class="card">
+    <h2>Bottom row (panels 4–6)</h2>
+    <div class="clockmodes" id="modeGrid">
+      <div class="mode-opt" data-v="0">Off</div><div class="mode-opt" data-v="1">Countdown</div><div class="mode-opt" data-v="2">Count up</div><div class="mode-opt" data-v="6">Countdown &amp; Count up</div><div class="mode-opt" data-v="3">Date</div><div class="mode-opt" data-v="4">Scroll text</div><div class="mode-opt" data-v="7">DAYS LEFT</div>
+    </div>
+    <p class="hint">Scroll text, timer operation, and the DAYS LEFT number are controlled from the Control page. Choose “Countdown & Count up” to switch between both timer types there.</p>
+  </section>
+
+  <section class="card">
+    <h2>Countdown buzzer</h2>
+    <div class="row"><div><label for="buzzerEnabled">Sound buzzer on countdown completion</label><div class="hint">Active buzzer on GPIO 11. Beeps three short pulses when a countdown reaches zero.</div></div><label class="switch"><input type="checkbox" id="buzzerEnabled"><span class="track"></span><span class="thumb"></span></label></div>
+  </section>
+
+  <section class="card">
+    <h2>Wi-Fi</h2>
+    <div class="row"><div><label>Nearby networks</label><div class="hint">Scan and tap a network to fill in its name.</div></div><button class="btn secondary" id="scanBtn" type="button">Scan</button></div>
+    <div id="scanResults" class="hint" style="display:none;margin:6px 0 4px"></div>
+    <div class="row"><div><label for="ssid">Network name</label><div class="hint">The setup hotspot remains active at all times.</div></div><input type="text" id="ssid" maxlength="32" autocomplete="username" placeholder="SSID"></div>
+    <div class="row"><div><label for="pass">Password</label><div class="hint">Leave blank to retain the stored password.</div></div><input type="password" id="pass" maxlength="64" autocomplete="current-password" placeholder="Password"></div>
+    <p class="hint" id="wifiHint"></p>
+  </section>
+
+  <section class="card">
+    <h2>Security</h2>
+    <div class="row"><div><label for="adminPin">Admin PIN</label><div class="hint" id="pinStatus">—</div></div><input type="text" id="adminPin" maxlength="16" placeholder="Leave blank to keep current"></div>
+    <p class="hint">When a PIN is set, changing settings or the timer from any device requires it. This browser remembers the PIN once entered.</p>
+    <div class="btnrow" style="display:flex;gap:9px"><button class="btn secondary" id="clearPinBtn" type="button">Remove PIN protection</button></div>
+  </section>
+
+  <div class="save-bar"><button class="btn secondary" type="button" onclick="location.href='/control'">Open control</button><button class="btn" id="saveBtn" type="button">Save settings</button></div>
+</main>
+<footer>Developed by Infra Digitech Pvt Ltd.</footer>
+
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+let wsRetry = 1000;
+let loadedSsid = '';
+let lastStatusAt = 0;
+let statusBusy = false;
+let wsSocket = null;
+const TIMEZONES = [
+  ['UTC','Universal Time (UTC)',0],['US_EAST','United States — Eastern',-300],['US_CENTRAL','United States — Central',-360],['US_MOUNTAIN','United States — Mountain',-420],['US_PACIFIC','United States — Pacific',-480],
+  ['CANADA_ATL','Canada — Atlantic',-240],['MEXICO','Mexico — Central',-360],['BRAZIL','Brazil — Brasília',-180],['ARGENTINA','Argentina — Buenos Aires',-180],['CHILE','Chile — Santiago',-240],
+  ['UK','United Kingdom — London',0],['IRELAND','Ireland — Dublin',0],['PORTUGAL','Portugal — Lisbon',0],['EU_CENTRAL','Germany / France / Italy / Spain',60],['EU_EAST','Greece / Finland / Romania',120],
+  ['NIGERIA','Nigeria — Lagos',60],['SOUTH_AFRICA','South Africa — Johannesburg',120],['EGYPT','Egypt — Cairo',120],['KENYA','Kenya — Nairobi',180],['SAUDI','Saudi Arabia — Riyadh',180],
+  ['UAE','United Arab Emirates — Dubai',240],['PAKISTAN','Pakistan — Islamabad',300],['INDIA','India — New Delhi',330],['NEPAL','Nepal — Kathmandu',345],['BANGLADESH','Bangladesh — Dhaka',360],
+  ['MYANMAR','Myanmar — Yangon',390],['THAILAND','Thailand — Bangkok',420],['CHINA','China — Beijing',480],['SINGAPORE','Singapore',480],['JAPAN','Japan — Tokyo',540],
+  ['AUS_DARWIN','Australia — Darwin',570],['AUS_BRISBANE','Australia — Brisbane',600],['AUS_SYDNEY','Australia — Sydney (standard)',600],['NEW_ZEALAND','New Zealand — Auckland (standard)',720]
+];
+function offsetText(minutes){const sign=minutes>=0?'+':'-';const value=Math.abs(minutes);return `UTC${sign}${String(Math.floor(value/60)).padStart(2,'0')}:${String(value%60).padStart(2,'0')}`;}
+function buildTimezones(){const select=$('timezone');for(const [id,name,offset] of TIMEZONES){const option=document.createElement('option');option.value=id;option.dataset.offset=String(offset);option.textContent=`${name} · ${offsetText(offset)}`;select.appendChild(option);}}
+function notify(message,type='ok'){const el=$('notice');el.textContent=message;el.className=`notice show ${type}`;clearTimeout(notify.timer);notify.timer=setTimeout(()=>el.className='notice',4000);}
+async function fetchJson(url,options={}){
+  const controller=new AbortController();const timeoutMs=options.timeoutMs||6500;const timeout=setTimeout(()=>controller.abort(),timeoutMs);
+  try{const fetchOptions={...options,signal:controller.signal};delete fetchOptions.timeoutMs;const response=await fetch(url,fetchOptions);let data={};try{data=await response.json();}catch(_){}if(!response.ok){const err=new Error(data.error||`Request failed (${response.status})`);err.status=response.status;throw err;}return data;}
+  catch(err){if(err.name==='AbortError')throw new Error('The clock did not respond in time. Check the setup hotspot or network.');throw err;}
+  finally{clearTimeout(timeout);}
+}
+// Mirrors control.html: an optional admin PIN, kept in localStorage on this
+// browser and attached as a header, with a one-time prompt on first rejection.
+function getPin(){return localStorage.getItem('p10AdminPin')||'';}
+function setPin(pin){if(pin)localStorage.setItem('p10AdminPin',pin);else localStorage.removeItem('p10AdminPin');}
+async function postJsonRaw(url,body){const headers={'Content-Type':'application/json'};const pin=getPin();if(pin)headers['X-Admin-Pin']=pin;return fetchJson(url,{method:'POST',headers,body:JSON.stringify(body)});}
+async function postJson(url,body){
+  try{return await postJsonRaw(url,body);}
+  catch(err){
+    if(err.status===401){const entered=window.prompt('This device requires an admin PIN to make changes:');if(entered){setPin(entered);return await postJsonRaw(url,body);}}
+    throw err;
+  }
+}
+async function getJson(url){const headers={};const pin=getPin();if(pin)headers['X-Admin-Pin']=pin;return fetchJson(url,{headers});}
+function setLinkState(type,message){const el=$('linkState');el.className=`connection ${type}`;el.textContent=message;}
+function delay(ms){return new Promise(resolve=>setTimeout(resolve,ms));}
+function setMode(value){document.querySelectorAll('.mode-opt').forEach(el=>el.classList.toggle('active',Number(el.dataset.v)===Number(value)));$('modeGrid').dataset.selected=String(value);}
+document.querySelectorAll('.mode-opt').forEach(el=>el.addEventListener('click',()=>setMode(el.dataset.v)));
+$('brightness').addEventListener('input',e=>$('brightVal').textContent=`${e.target.value}%`);
+
+async function loadSettings(){
+  const d=await getJson('/api/settings');
+  $('use24h').checked=Boolean(d.use24h);$('blinkColon').checked=Boolean(d.blinkColon);$('brightness').value=d.brightness;$('brightVal').textContent=`${d.brightness}%`;
+  $('topFontStyle').value=String(d.topFontStyle||0);$('bottomFontStyle').value=String(d.bottomFontStyle||0);$('buzzerEnabled').checked=d.buzzerEnabled!==false;
+  $('ssid').value=d.ssid||'';loadedSsid=d.ssid||'';setMode(d.bottomMode);
+  const tzId=d.timezoneId||'INDIA';const match=TIMEZONES.find(t=>t[0]===tzId)||TIMEZONES.find(t=>t[2]===Number(d.utcOffsetMinutes));$('timezone').value=(match||TIMEZONES[0])[0];
+  $('wifiHint').textContent=d.wifiMessage || (d.staConnected?'Connected to station Wi-Fi. The setup hotspot is also active.':'Station Wi-Fi is not connected. Use the permanent setup hotspot to configure it.');
+  $('pinStatus').textContent=d.adminPinSet?'Protected — a PIN is currently required to make changes.':'Not protected — anyone on the network can change settings.';
+  $('fwVersion').textContent=d.firmwareVersion?`v${d.firmwareVersion}`:'';
+}
+
+$('saveBtn').addEventListener('click',async()=>{
+  const button=$('saveBtn');button.disabled=true;button.textContent='Saving…';
+  try{
+    const tz=$('timezone').selectedOptions[0];
+    const body={use24h:$('use24h').checked,blinkColon:$('blinkColon').checked,timezoneId:$('timezone').value,utcOffsetMinutes:Number(tz.dataset.offset),brightness:Number($('brightness').value),topFontStyle:Number($('topFontStyle').value),bottomFontStyle:Number($('bottomFontStyle').value),bottomMode:Number($('modeGrid').dataset.selected||0),buzzerEnabled:$('buzzerEnabled').checked,ssid:$('ssid').value.trim()};
+    if($('pass').value.length || $('ssid').value.trim()!==loadedSsid)body.pass=$('pass').value;
+    const pinValue=$('adminPin').value.trim();
+    if(pinValue.length){ body.adminPin=pinValue; }
+    await postJson('/api/settings',body);
+    if(pinValue.length) setPin(pinValue); // Keep this browser working after setting a new PIN.
+    $('pass').value='';$('adminPin').value='';
+    notify('Settings saved successfully.');
+    await loadSettings();
+    await refreshStatus();
+  }catch(err){notify(err.message,'error');}
+  finally{button.disabled=false;button.textContent='Save settings';}
+});
+
+$('clearPinBtn').addEventListener('click',async()=>{
+  if(!window.confirm('Remove PIN protection? Anyone on the network will then be able to change settings.'))return;
+  try{
+    await postJson('/api/settings',{clearAdminPin:true});
+    setPin('');
+    notify('PIN protection removed.');
+    await loadSettings();
+  }catch(err){notify(err.message,'error');}
+});
+
+$('scanBtn').addEventListener('click',async()=>{
+  const button=$('scanBtn');const results=$('scanResults');button.disabled=true;button.textContent='Scanning…';results.style.display='block';results.textContent='Starting a background Wi-Fi scan…';
+  try{
+    let data=null;
+    for(let attempt=0;attempt<20;attempt++){
+      data=await getJson('/api/wifi/scan');
+      if(!data.scanning)break;
+      results.textContent=`Scanning nearby networks${'.'.repeat((attempt%3)+1)}`;
+      await delay(600);
+    }
+    if(!data||data.scanning)throw new Error('Wi-Fi scan is taking longer than expected. Try again.');
+    const networks=(data.networks||[]).slice().sort((a,b)=>b.rssi-a.rssi);
+    if(!networks.length){results.textContent='No networks found. Move closer to the router and scan again.';}
+    else{results.innerHTML='';for(const n of networks){const row=document.createElement('div');const quality=n.rssi>=-60?'Strong':n.rssi>=-72?'Fair':'Weak';row.style.cssText='padding:7px 0;cursor:pointer;display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--border)';row.innerHTML=`<span>${n.secure?'🔒 ':''}${n.ssid||'(hidden)'}</span><span>${quality} · ${n.rssi} dBm</span>`;row.addEventListener('click',()=>{$('ssid').value=n.ssid;$('pass').focus();});results.appendChild(row);}}
+  }catch(err){results.textContent=`Scan failed: ${err.message}`;}
+  finally{button.disabled=false;button.textContent='Scan';}
+});
+
+function pad(n){return String(Number(n)||0).padStart(2,'0');}
+function updateStatus(d){
+  lastStatusAt=Date.now();setLinkState('ok',`Connected to clock · live sync active · revision ${d.revision??'—'}`);
+  $('statTime').textContent=`${pad(d.h)}:${pad(d.m)}:${pad(d.s)}`;
+  const source=String(d.timeSourceName||d.timeSource||'—').toUpperCase();$('statSource').innerHTML=`<span class="pill ${source==='GPS'||source==='NTP'?'ok':'warn'}">${source}</span>`;
+  if(d.staConnected){$('statWifi').textContent=`${d.wifiConnectedSsid||d.wifiTargetSsid||'Connected'} · ${d.wifiRssi} dBm · ${d.staIp||''}`;}
+  else if(d.wifiConnecting){$('statWifi').textContent=`Connecting to ${d.wifiTargetSsid||'network'}…`;}
+  else{$('statWifi').textContent=d.wifiMessage||'Not connected';}
+  $('wifiHint').textContent=`${d.wifiMessage||'—'}${Number(d.wifiRetryInSeconds)?` Automatic retry in ${d.wifiRetryInSeconds}s.`:''}`;
+  $('statAp').textContent=d.apActive?`${d.apSsid||'P10Clock-Setup'} · ${d.apIp||''}`:'Inactive';
+    const up=Number(d.uptime)||0;$('statUptime').textContent=`${Math.floor(up/3600)}h ${Math.floor((up%3600)/60)}m`;
+}
+async function refreshStatus(){if(statusBusy)return;statusBusy=true;try{updateStatus(await getJson('/api/status'));}finally{statusBusy=false;}}
+function connectWs(){
+  const scheme=location.protocol==='https:'?'wss':'ws';setLinkState('warn','Reconnecting to the clock…');wsSocket=new WebSocket(`${scheme}://${location.host}/ws`);
+  wsSocket.onopen=()=>{wsRetry=1000;setLinkState('ok','Connected to clock · synchronizing…');refreshStatus().catch(()=>{});};
+  wsSocket.onmessage=e=>{try{updateStatus(JSON.parse(e.data));}catch(_){}};
+  wsSocket.onclose=()=>{setLinkState('warn',`Clock link interrupted · retrying in ${Math.ceil(wsRetry/1000)}s`);setTimeout(connectWs,wsRetry);wsRetry=Math.min(10000,Math.round(wsRetry*1.6));};
+  wsSocket.onerror=()=>wsSocket.close();
+}
+setInterval(async()=>{if(Date.now()-lastStatusAt<2200)return;try{await refreshStatus();}catch(_){setLinkState('error','Clock is not responding. Connect to the setup hotspot or check the network.');}},2000);
+buildTimezones();
+(async()=>{try{await loadSettings();connectWs();await refreshStatus();}catch(err){setLinkState('error',`Unable to reach the clock: ${err.message}`);notify(`Unable to load settings: ${err.message}`,'error');setTimeout(()=>location.reload(),5000);}})();
+</script>
+</body>
+</html>
