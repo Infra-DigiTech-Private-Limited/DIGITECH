@@ -1,0 +1,27 @@
+# Name,     Type, SubType,   Offset,     Size,       Flags
+# Custom partition table for ESP32-S3 N16R8 (16MB flash)
+# InfraDigitech P10 Clock / Timer - Enterprise Edition
+#
+# Notes:
+# - No OTA partitions: the sketch never includes <Update.h> / ArduinoOTA,
+#   so a single "factory" app slot is used instead of ota_0/ota_1. This
+#   frees up several extra MB versus the stock dual-OTA scheme.
+# - "factory" app slot is 4MB, comfortably larger than this sketch will
+#   ever need (AsyncWebServer + ArduinoJson + DMD32 + RTClib + GPS + DHT
+#   together typically compile to well under 1.5MB).
+# - The data/spiffs partition (labeled "spiffs" for compatibility with the
+#   Arduino-ESP32 LittleFS library's default LittleFS.begin(true) lookup,
+#   even though it's actually formatted/mounted as LittleFS, not SPIFFS)
+#   holds control.html / settings.html (~43KB total today) with huge
+#   headroom (~11.9MB) for future assets/OTA-style file uploads.
+# - "coredump" lets you capture a crash backtrace with esp_core_dump / the
+#   ESP-IDF coredump tools if the board ever panics again, instead of just
+#   silently resetting.
+#
+# Total used: exactly 0x1000000 (16MB), no overflow.
+#
+nvs,        data, nvs,       0x9000,     0x5000,
+phy_init,   data, phy,       0xE000,     0x1000,
+factory,    app,  factory,   0x10000,    0x400000,
+spiffs,     data, spiffs,    0x410000,   0xBE0000,
+coredump,   data, coredump,  0xFF0000,   0x10000,
