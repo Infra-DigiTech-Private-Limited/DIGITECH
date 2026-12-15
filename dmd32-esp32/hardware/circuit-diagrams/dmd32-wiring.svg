@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 547" width="1000" height="547">
+<rect width="1000" height="547" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#1a4fa0"/>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >DMD32 Library: P10 Panel Wiring</text>
+<text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
+<line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
+<text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
+<text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
+<rect x="70" y="120" width="250" height="254" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
+<text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >ESP32 / ESP32-S3</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >pins set in DMD32.h</text>
+<rect x="610" y="174" width="320" height="190" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="259.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >P10 panels (HUB12)</text>
+<text x="750" y="274.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >first panel input</text>
+<text x="750" y="287.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >connector</text>
+<line x1="740" y1="180" x2="740" y2="358" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="70" y1="408" x2="96" y2="408" stroke="#1a4fa0" stroke-width="3"/>
+<text x="102" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Signal / bus</text>
+<line x1="193.2" y1="408" x2="219.2" y2="408" stroke="#222222" stroke-width="3"/>
+<text x="225.2" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Ground</text>
+<text x="70" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1a4fa0" text-anchor="start" letter-spacing="1">NOTES</text>
+<text x="70" y="460" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• These are the pins in this modified DMD32 copy (the upstream library uses different VSPI pins).</text>
+<text x="70" y="479" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Panels need their own 5 V supply; join its GND to the ESP32 GND.</text>
+<text x="70" y="498" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Pins are taken from the firmware source. Check against the PCB before production.</text>
+<line x1="320" y1="191.0" x2="610" y2="191.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO15</text>
+<text x="622" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >nOE</text>
+<rect x="414.8" y="182.0" width="100.39999999999999" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >output enable</text>
+<line x1="320" y1="217.0" x2="610" y2="217.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="217.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="217.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO16</text>
+<text x="622" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >A</text>
+<rect x="425.0" y="208.0" width="80.0" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >row select</text>
+<line x1="320" y1="243.0" x2="610" y2="243.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="243.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="243.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO17</text>
+<text x="622" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >B</text>
+<rect x="425.0" y="234.0" width="80.0" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >row select</text>
+<line x1="320" y1="269.0" x2="610" y2="269.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="269.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="269.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="273.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO18</text>
+<text x="622" y="273.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >CLK</text>
+<rect x="428.4" y="260.0" width="73.19999999999999" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="273.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >SPI clock</text>
+<line x1="320" y1="295.0" x2="610" y2="295.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="295.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="295.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="299.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO21</text>
+<text x="622" y="299.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >SCLK</text>
+<rect x="442.0" y="286.0" width="46.0" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="299.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >latch</text>
+<line x1="320" y1="321.0" x2="610" y2="321.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="321.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="321.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="325.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO14</text>
+<text x="622" y="325.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >R</text>
+<rect x="431.8" y="312.0" width="66.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="325.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >SPI data</text>
+<line x1="320" y1="347.0" x2="610" y2="347.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="347.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="347.0" r="3.6" fill="#222222"/>
+<text x="308" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<text x="70" y="535" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: dmd32-wiring  |  derived from firmware pin definitions</text>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 647" width="1000" height="647">
+<rect width="1000" height="647" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#1a4fa0"/>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >Low Range: LoRa Booster (Repeater)</text>
+<text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
+<line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
+<text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
+<text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
+<rect x="70" y="120" width="250" height="354" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
+<text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >Arduino UNO / Nano</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >BOOSTER_SYNC</text>
+<rect x="610" y="174" width="320" height="216" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="279.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >LoRa RA-02</text>
+<text x="750" y="294.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >SX1278, 433 MHz</text>
+<line x1="740" y1="180" x2="740" y2="384" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="404" width="320" height="60" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="437.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >LEDs</text>
+<line x1="740" y1="410" x2="740" y2="458" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="70" y1="508" x2="96" y2="508" stroke="#1a4fa0" stroke-width="3"/>
+<text x="102" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Signal / bus</text>
+<line x1="193.2" y1="508" x2="219.2" y2="508" stroke="#c62828" stroke-width="3"/>
+<text x="225.2" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Supply</text>
+<line x1="276.79999999999995" y1="508" x2="302.79999999999995" y2="508" stroke="#222222" stroke-width="3"/>
+<text x="308.79999999999995" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Ground</text>
+<line x1="360.4" y1="508" x2="386.4" y2="508" stroke="#b26a00" stroke-width="3"/>
+<text x="392.4" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Output (LED, buzzer)</text>
+<text x="70" y="540" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1a4fa0" text-anchor="start" letter-spacing="1">NOTES</text>
+<text x="70" y="560" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• RA-02 runs on 3.3 V only. Do not power it from 5 V.</text>
+<text x="70" y="579" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Give each booster its own BOOSTER_ID (0-3) before uploading.</text>
+<text x="70" y="598" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Pins are taken from the firmware source. Check against the PCB before production.</text>
+<line x1="320" y1="191.0" x2="610" y2="191.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >D10</text>
+<text x="622" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >NSS</text>
+<rect x="438.6" y="182.0" width="52.8" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >SPI SS</text>
+<line x1="320" y1="217.0" x2="610" y2="217.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="217.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="217.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >D9</text>
+<text x="622" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >RST</text>
+<rect x="442.0" y="208.0" width="46.0" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >reset</text>
+<line x1="320" y1="243.0" x2="610" y2="243.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="243.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="243.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >D2</text>
+<text x="622" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >DIO0</text>
+<rect x="448.8" y="234.0" width="32.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >IRQ</text>
+<line x1="320" y1="269.0" x2="610" y2="269.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="269.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="269.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="273.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >D11</text>
+<text x="622" y="273.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >MOSI</text>
+<rect x="448.8" y="260.0" width="32.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="273.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >SPI</text>
+<line x1="320" y1="295.0" x2="610" y2="295.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="295.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="295.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="299.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >D12</text>
+<text x="622" y="299.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >MISO</text>
+<rect x="448.8" y="286.0" width="32.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="299.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >SPI</text>
+<line x1="320" y1="321.0" x2="610" y2="321.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="321.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="321.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="325.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >D13</text>
+<text x="622" y="325.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >SCK</text>
+<rect x="448.8" y="312.0" width="32.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="325.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >SPI</text>
+<line x1="320" y1="347.0" x2="610" y2="347.0" stroke="#c62828" stroke-width="2.2"/>
+<circle cx="320" cy="347.0" r="3.6" fill="#c62828"/>
+<circle cx="610" cy="347.0" r="3.6" fill="#c62828"/>
+<text x="308" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="end" >3.3V</text>
+<text x="622" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="start" >VCC</text>
+<rect x="425.0" y="338.0" width="80.0" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >3.3 V only</text>
+<line x1="320" y1="373.0" x2="610" y2="373.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="373.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="373.0" r="3.6" fill="#222222"/>
+<text x="308" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<line x1="320" y1="421.0" x2="610" y2="421.0" stroke="#b26a00" stroke-width="2.2"/>
+<circle cx="320" cy="421.0" r="3.6" fill="#b26a00"/>
+<circle cx="610" cy="421.0" r="3.6" fill="#b26a00"/>
+<text x="308" y="425.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="end" >A0</text>
+<text x="622" y="425.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >RX LED</text>
+<rect x="408.0" y="412.0" width="114.0" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="425.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >packet received</text>
+<line x1="320" y1="447.0" x2="610" y2="447.0" stroke="#b26a00" stroke-width="2.2"/>
+<circle cx="320" cy="447.0" r="3.6" fill="#b26a00"/>
+<circle cx="610" cy="447.0" r="3.6" fill="#b26a00"/>
+<text x="308" y="451.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="end" >A1</text>
+<text x="622" y="451.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >TX LED</text>
+<rect x="411.4" y="438.0" width="107.2" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="451.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >packet re-sent</text>
+<text x="70" y="635" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: low-range-booster  |  derived from firmware pin definitions</text>
+</svg>

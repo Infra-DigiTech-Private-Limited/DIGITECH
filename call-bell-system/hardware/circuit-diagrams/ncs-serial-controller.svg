@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 517" width="1000" height="517">
+<rect width="1000" height="517" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#1a4fa0"/>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >Call Bell System (NCS Serial): Controller</text>
+<text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
+<line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
+<text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
+<text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
+<rect x="70" y="120" width="250" height="224" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
+<text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >ESP32</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >sketch_aug21a</text>
+<rect x="610" y="174" width="320" height="86" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="214.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >433 MHz RF receiver</text>
+<text x="750" y="229.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >EV1527</text>
+<line x1="740" y1="180" x2="740" y2="254" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="274" width="320" height="60" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="280.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >Display /</text>
+<text x="750" y="295.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >annunciator</text>
+<text x="750" y="310.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >receives</text>
+<text x="750" y="323.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >(AA5555AAA555)-style</text>
+<text x="750" y="336.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >frames</text>
+<line x1="740" y1="280" x2="740" y2="328" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="70" y1="378" x2="96" y2="378" stroke="#1a4fa0" stroke-width="3"/>
+<text x="102" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Signal / bus</text>
+<line x1="193.2" y1="378" x2="219.2" y2="378" stroke="#c62828" stroke-width="3"/>
+<text x="225.2" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Supply</text>
+<line x1="276.79999999999995" y1="378" x2="302.79999999999995" y2="378" stroke="#222222" stroke-width="3"/>
+<text x="308.79999999999995" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Ground</text>
+<line x1="360.4" y1="378" x2="386.4" y2="378" stroke="#2e7d32" stroke-width="3"/>
+<text x="392.4" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Serial (UART)</text>
+<text x="70" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1a4fa0" text-anchor="start" letter-spacing="1">NOTES</text>
+<text x="70" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• If the RF receiver runs on 5 V, level-shift its DATA line to 3.3 V.</text>
+<text x="70" y="449" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Boot messages also go out on TX0; the display should ignore lines that are not bracketed frames.</text>
+<text x="70" y="468" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Pins are taken from the firmware source. Check against the PCB before production.</text>
+<line x1="320" y1="191.0" x2="610" y2="191.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO2</text>
+<text x="622" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >DATA</text>
+<rect x="435.2" y="182.0" width="59.6" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >RF data</text>
+<line x1="320" y1="217.0" x2="610" y2="217.0" stroke="#c62828" stroke-width="2.2"/>
+<circle cx="320" cy="217.0" r="3.6" fill="#c62828"/>
+<circle cx="610" cy="217.0" r="3.6" fill="#c62828"/>
+<text x="308" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="end" >5V*</text>
+<text x="622" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="start" >VCC</text>
+<rect x="431.8" y="208.0" width="66.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >see note</text>
+<line x1="320" y1="243.0" x2="610" y2="243.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="243.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="243.0" r="3.6" fill="#222222"/>
+<text x="308" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<line x1="320" y1="291.0" x2="610" y2="291.0" stroke="#2e7d32" stroke-width="2.2"/>
+<circle cx="320" cy="291.0" r="3.6" fill="#2e7d32"/>
+<circle cx="610" cy="291.0" r="3.6" fill="#2e7d32"/>
+<text x="308" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="end" >TX0</text>
+<text x="622" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="start" >RX</text>
+<rect x="428.4" y="282.0" width="73.19999999999999" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >2400 baud</text>
+<line x1="320" y1="317.0" x2="610" y2="317.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="317.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="317.0" r="3.6" fill="#222222"/>
+<text x="308" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<text x="70" y="505" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: ncs-serial-controller  |  derived from firmware pin definitions</text>
+</svg>

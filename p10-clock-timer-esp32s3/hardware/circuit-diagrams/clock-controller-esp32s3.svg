@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 888" width="1000" height="888">
+<rect width="1000" height="888" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#1a4fa0"/>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >P10 Clock / Timer Controller</text>
+<text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
+<line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
+<text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
+<text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
+<rect x="70" y="120" width="250" height="576" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
+<text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >ESP32-S3</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >N16R8 (16 MB flash, 8 MB</text>
+<text x="86" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >PSRAM)</text>
+<rect x="610" y="174" width="320" height="190" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="259.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >P10 panels (HUB12)</text>
+<text x="750" y="274.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >first panel input</text>
+<text x="750" y="287.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >connector</text>
+<line x1="740" y1="180" x2="740" y2="358" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="378" width="320" height="86" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="418.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >GPS module</text>
+<text x="750" y="433.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >NMEA, 9600 baud (RX only)</text>
+<line x1="740" y1="384" x2="740" y2="458" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="478" width="320" height="112" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="531.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >DS1307 RTC</text>
+<text x="750" y="546.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >with backup cell</text>
+<line x1="740" y1="484" x2="740" y2="584" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="604" width="320" height="34" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="624.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >Active buzzer</text>
+<line x1="740" y1="610" x2="740" y2="632" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="652" width="320" height="34" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="666.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >Status LED</text>
+<text x="750" y="681.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >optional (USE_STATUS_LED)</text>
+<line x1="740" y1="658" x2="740" y2="680" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="70" y1="730" x2="96" y2="730" stroke="#1a4fa0" stroke-width="3"/>
+<text x="102" y="734" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Signal / bus</text>
+<line x1="193.2" y1="730" x2="219.2" y2="730" stroke="#222222" stroke-width="3"/>
+<text x="225.2" y="734" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Ground</text>
+<line x1="276.79999999999995" y1="730" x2="302.79999999999995" y2="730" stroke="#2e7d32" stroke-width="3"/>
+<text x="308.79999999999995" y="734" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Serial (UART)</text>
+<line x1="406.59999999999997" y1="730" x2="432.59999999999997" y2="730" stroke="#c62828" stroke-width="3"/>
+<text x="438.59999999999997" y="734" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Supply</text>
+<line x1="490.19999999999993" y1="730" x2="516.1999999999999" y2="730" stroke="#b26a00" stroke-width="3"/>
+<text x="522.1999999999999" y="734" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Output (LED, buzzer)</text>
+<text x="70" y="762" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1a4fa0" text-anchor="start" letter-spacing="1">NOTES</text>
+<text x="70" y="782" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Layout: 3 x 2 P10 panels (96 x 32). Panels need their own 5 V supply; join its GND to the ESP32 GND.</text>
+<text x="70" y="801" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Do not use GPIO 35-37: the octal PSRAM uses them on N16R8 modules.</text>
+<text x="70" y="820" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Same wiring for firmware v3.6.2 (P10_Clock_Fixedd) and v3.5.1 (Clock_working).</text>
+<text x="70" y="839" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Pins are taken from the firmware source. Check against the PCB before production.</text>
+<line x1="320" y1="191.0" x2="610" y2="191.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO15</text>
+<text x="622" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >nOE</text>
+<rect x="414.8" y="182.0" width="100.39999999999999" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >output enable</text>
+<line x1="320" y1="217.0" x2="610" y2="217.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="217.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="217.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO16</text>
+<text x="622" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >A</text>
+<rect x="425.0" y="208.0" width="80.0" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >row select</text>
+<line x1="320" y1="243.0" x2="610" y2="243.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="243.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="243.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO17</text>
+<text x="622" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >B</text>
+<rect x="425.0" y="234.0" width="80.0" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >row select</text>
+<line x1="320" y1="269.0" x2="610" y2="269.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="269.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="269.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="273.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO18</text>
+<text x="622" y="273.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >CLK</text>
+<rect x="428.4" y="260.0" width="73.19999999999999" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="273.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >SPI clock</text>
+<line x1="320" y1="295.0" x2="610" y2="295.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="295.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="295.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="299.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO21</text>
+<text x="622" y="299.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >SCLK</text>
+<rect x="442.0" y="286.0" width="46.0" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="299.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >latch</text>
+<line x1="320" y1="321.0" x2="610" y2="321.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="321.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="321.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="325.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO14</text>
+<text x="622" y="325.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >R</text>
+<rect x="431.8" y="312.0" width="66.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="325.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >SPI data</text>
+<line x1="320" y1="347.0" x2="610" y2="347.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="347.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="347.0" r="3.6" fill="#222222"/>
+<text x="308" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<line x1="320" y1="395.0" x2="610" y2="395.0" stroke="#2e7d32" stroke-width="2.2"/>
+<circle cx="320" cy="395.0" r="3.6" fill="#2e7d32"/>
+<circle cx="610" cy="395.0" r="3.6" fill="#2e7d32"/>
+<text x="308" y="399.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="end" >GPIO4 (RX)</text>
+<text x="622" y="399.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="start" >TX</text>
+<rect x="428.4" y="386.0" width="73.19999999999999" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="399.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >9600 baud</text>
+<line x1="320" y1="421.0" x2="610" y2="421.0" stroke="#c62828" stroke-width="2.2"/>
+<circle cx="320" cy="421.0" r="3.6" fill="#c62828"/>
+<circle cx="610" cy="421.0" r="3.6" fill="#c62828"/>
+<text x="308" y="425.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="end" >3.3V</text>
+<text x="622" y="425.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="start" >VCC</text>
+<line x1="320" y1="447.0" x2="610" y2="447.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="447.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="447.0" r="3.6" fill="#222222"/>
+<text x="308" y="451.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="451.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<line x1="320" y1="495.0" x2="610" y2="495.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="495.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="495.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="499.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO8</text>
+<text x="622" y="499.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >SDA</text>
+<rect x="448.8" y="486.0" width="32.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="499.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >I2C</text>
+<line x1="320" y1="521.0" x2="610" y2="521.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="521.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="521.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="525.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >GPIO9</text>
+<text x="622" y="525.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >SCL</text>
+<rect x="448.8" y="512.0" width="32.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="525.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >I2C</text>
+<line x1="320" y1="547.0" x2="610" y2="547.0" stroke="#c62828" stroke-width="2.2"/>
+<circle cx="320" cy="547.0" r="3.6" fill="#c62828"/>
+<circle cx="610" cy="547.0" r="3.6" fill="#c62828"/>
+<text x="308" y="551.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="end" >5V</text>
+<text x="622" y="551.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="start" >VCC</text>
+<line x1="320" y1="573.0" x2="610" y2="573.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="573.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="573.0" r="3.6" fill="#222222"/>
+<text x="308" y="577.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="577.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<line x1="320" y1="621.0" x2="610" y2="621.0" stroke="#b26a00" stroke-width="2.2"/>
+<circle cx="320" cy="621.0" r="3.6" fill="#b26a00"/>
+<circle cx="610" cy="621.0" r="3.6" fill="#b26a00"/>
+<text x="308" y="625.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="end" >GPIO11</text>
+<text x="622" y="625.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >+</text>
+<rect x="421.6" y="612.0" width="86.8" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="625.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >active HIGH</text>
+<line x1="320" y1="669.0" x2="610" y2="669.0" stroke="#b26a00" stroke-width="2.2"/>
+<circle cx="320" cy="669.0" r="3.6" fill="#b26a00"/>
+<circle cx="610" cy="669.0" r="3.6" fill="#b26a00"/>
+<text x="308" y="673.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="end" >GPIO48</text>
+<text x="622" y="673.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >LED</text>
+<rect x="411.4" y="660.0" width="107.2" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="673.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >off by default</text>
+<text x="70" y="876" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: clock-controller-esp32s3  |  derived from firmware pin definitions</text>
+</svg>
