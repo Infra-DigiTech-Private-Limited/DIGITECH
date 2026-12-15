@@ -6,19 +6,20 @@ Infra DigiTech Private Limited
 
 ## Documentation
 
-- **User manual:** [docs/user-manual/Wireless_Nurse_Call_LoRa_Manual_v1.pdf](docs/user-manual/Wireless_Nurse_Call_LoRa_Manual_v1.pdf) (HTML source alongside)
-- **Circuit diagrams:** [hardware/](hardware/README.md)
+- **System user manual:** [docs/user-manual/Wireless_Nurse_Call_LoRa_Manual_v1.pdf](docs/user-manual/Wireless_Nurse_Call_LoRa_Manual_v1.pdf)
+- **Unit manuals and circuit diagrams:** one for every unit, in the table below
+- **All circuit diagrams:** [hardware/](hardware/README.md)
 - **Technical reference** (pins, protocols, settings, libraries): [docs/technical/](docs/technical/)
 
-## Firmware
+## Units
 
-| Folder | Board | Role |
-|---|---|---|
-| [`firmware/transmitter/LoraNCStrans_hybrid_power_battery`](firmware/transmitter/LoraNCStrans_hybrid_power_battery) | Arduino UNO / Nano | Bed / room transmitter (battery or mains) |
-| [`firmware/receiver/LoraNCSrecv_reliable`](firmware/receiver/LoraNCSrecv_reliable) | Arduino UNO / Nano | Receiver at the display |
-| [`firmware/experimental/node-gateway-ack/power`](firmware/experimental/node-gateway-ack/power) | ATmega328 | Acknowledged node / gateway. Incomplete: 4 header files missing |
+| Unit | Firmware | Unit manual | Circuit diagram |
+|---|---|---|---|
+| LoRa Nurse Call: Bed / Room Transmitter | [`firmware/transmitter`](firmware/transmitter) | [PDF](docs/user-manual/units/NCS_LoRa_Bed_Transmitter_Manual_v1.pdf) | [SVG](hardware/circuit-diagrams/bed-transmitter.svg) / [PDF](hardware/circuit-diagrams/bed-transmitter.pdf) |
+| LoRa Nurse Call: Display Receiver | [`firmware/receiver`](firmware/receiver) | [PDF](docs/user-manual/units/NCS_LoRa_Display_Receiver_Manual_v1.pdf) | [SVG](hardware/circuit-diagrams/display-receiver.svg) / [PDF](hardware/circuit-diagrams/display-receiver.pdf) |
+| LoRa Nurse Call: Node / Gateway (Experimental) | [`firmware/experimental/node-gateway-ack`](firmware/experimental/node-gateway-ack) | [PDF](docs/user-manual/units/NCS_LoRa_Node_Gateway_Manual_v1.pdf) | [SVG](hardware/circuit-diagrams/node-gateway-ack.svg) / [PDF](hardware/circuit-diagrams/node-gateway-ack.pdf) |
 
-Each sketch folder keeps its own README. Pre-compiled images, where available, are in a `release/` folder next to the sketch (`.hex` and `.with_bootloader.hex`).
+Pre-compiled images, where available, are in a `release/` folder next to the sketch (`.hex` and `.with_bootloader.hex`).
 
 ## Known issues
 
@@ -38,7 +39,14 @@ ncs-lora-7seg/
 │   │   └── node-gateway-ack.md
 │   └── user-manual/
 │       ├── Wireless_Nurse_Call_LoRa_Manual_v1.html
-│       └── Wireless_Nurse_Call_LoRa_Manual_v1.pdf
+│       ├── Wireless_Nurse_Call_LoRa_Manual_v1.pdf
+│       └── units/
+│           ├── NCS_LoRa_Bed_Transmitter_Manual_v1.html
+│           ├── NCS_LoRa_Bed_Transmitter_Manual_v1.pdf
+│           ├── NCS_LoRa_Display_Receiver_Manual_v1.html
+│           ├── NCS_LoRa_Display_Receiver_Manual_v1.pdf
+│           ├── NCS_LoRa_Node_Gateway_Manual_v1.html
+│           └── NCS_LoRa_Node_Gateway_Manual_v1.pdf
 ├── firmware/
 │   ├── experimental/
 │   │   └── node-gateway-ack/
@@ -58,6 +66,10 @@ ncs-lora-7seg/
     ├── README.md
     ├── Wireless_Nurse_Call_LoRa_Circuit_Diagrams_v1.pdf
     └── circuit-diagrams/
+        ├── bed-transmitter.pdf
         ├── bed-transmitter.svg
-        └── display-receiver.svg
+        ├── display-receiver.pdf
+        ├── display-receiver.svg
+        ├── node-gateway-ack.pdf
+        └── node-gateway-ack.svg
 ```

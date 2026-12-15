@@ -6,18 +6,19 @@ Infra DigiTech Private Limited
 
 ## Documentation
 
-- **User manual:** [docs/user-manual/Wireless_Call_Bell_System_Manual_v1.pdf](docs/user-manual/Wireless_Call_Bell_System_Manual_v1.pdf) (HTML source alongside)
-- **Circuit diagrams:** [hardware/](hardware/README.md)
+- **System user manual:** [docs/user-manual/Wireless_Call_Bell_System_Manual_v1.pdf](docs/user-manual/Wireless_Call_Bell_System_Manual_v1.pdf)
+- **Unit manuals and circuit diagrams:** one for every unit, in the table below
+- **All circuit diagrams:** [hardware/](hardware/README.md)
 - **Technical reference** (pins, protocols, settings, libraries): [docs/technical/](docs/technical/)
 
-## Firmware
+## Units
 
-| Folder | Board | Role |
-|---|---|---|
-| [`firmware/industrial/Call_Bell_System_Industrial`](firmware/industrial/Call_Bell_System_Industrial) | ESP32-S3 | Industrial controller, up to 12 units |
-| [`firmware/ncs-serial/sketch_aug21a`](firmware/ncs-serial/sketch_aug21a) | ESP32 | RF-to-serial controller for displays, up to 100 units |
+| Unit | Firmware | Unit manual | Circuit diagram |
+|---|---|---|---|
+| Call Bell System: Industrial Controller | [`firmware/industrial`](firmware/industrial) | [PDF](docs/user-manual/units/Call_Bell_Industrial_Controller_Manual_v1.pdf) | [SVG](hardware/circuit-diagrams/industrial-controller.svg) / [PDF](hardware/circuit-diagrams/industrial-controller.pdf) |
+| Call Bell System: NCS Serial Controller | [`firmware/ncs-serial`](firmware/ncs-serial) | [PDF](docs/user-manual/units/Call_Bell_NCS_Serial_Controller_Manual_v1.pdf) | [SVG](hardware/circuit-diagrams/ncs-serial-controller.svg) / [PDF](hardware/circuit-diagrams/ncs-serial-controller.pdf) |
 
-Each sketch folder keeps its own README. Pre-compiled images, where available, are in a `release/` folder next to the sketch (`.hex` and `.with_bootloader.hex`).
+Pre-compiled images, where available, are in a `release/` folder next to the sketch (`.hex` and `.with_bootloader.hex`).
 
 ## Repository layout
 
@@ -30,7 +31,12 @@ call-bell-system/
 │   │   └── ncs-serial.md
 │   └── user-manual/
 │       ├── Wireless_Call_Bell_System_Manual_v1.html
-│       └── Wireless_Call_Bell_System_Manual_v1.pdf
+│       ├── Wireless_Call_Bell_System_Manual_v1.pdf
+│       └── units/
+│           ├── Call_Bell_Industrial_Controller_Manual_v1.html
+│           ├── Call_Bell_Industrial_Controller_Manual_v1.pdf
+│           ├── Call_Bell_NCS_Serial_Controller_Manual_v1.html
+│           └── Call_Bell_NCS_Serial_Controller_Manual_v1.pdf
 ├── firmware/
 │   ├── industrial/
 │   │   └── Call_Bell_System_Industrial/
@@ -45,6 +51,8 @@ call-bell-system/
     ├── README.md
     ├── Wireless_Call_Bell_System_Circuit_Diagrams_v1.pdf
     └── circuit-diagrams/
+        ├── industrial-controller.pdf
         ├── industrial-controller.svg
+        ├── ncs-serial-controller.pdf
         └── ncs-serial-controller.svg
 ```

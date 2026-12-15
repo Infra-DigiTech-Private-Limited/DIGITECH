@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 491" width="1000" height="491">
+<rect width="1000" height="491" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#1a4fa0"/>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >Countdown Timer: ESP8266 Web Module</text>
+<text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
+<line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
+<text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
+<text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
+<rect x="70" y="120" width="250" height="198" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
+<text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >ESP8266</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >COUNTDOWN_ESP</text>
+<rect x="610" y="174" width="320" height="60" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="201.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >Arduino UNO display</text>
+<text x="750" y="216.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >P10_COUNTDOWN or 3x2panel</text>
+<line x1="740" y1="180" x2="740" y2="228" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="248" width="320" height="60" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="268.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >Power supply</text>
+<text x="750" y="283.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >regulated 3.3 V for the</text>
+<text x="750" y="296.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >ESP8266</text>
+<line x1="740" y1="254" x2="740" y2="302" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="70" y1="352" x2="96" y2="352" stroke="#2e7d32" stroke-width="3"/>
+<text x="102" y="356" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Serial (UART)</text>
+<line x1="199.8" y1="352" x2="225.8" y2="352" stroke="#222222" stroke-width="3"/>
+<text x="231.8" y="356" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Ground</text>
+<line x1="283.4" y1="352" x2="309.4" y2="352" stroke="#c62828" stroke-width="3"/>
+<text x="315.4" y="356" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Supply</text>
+<text x="70" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1a4fa0" text-anchor="start" letter-spacing="1">NOTES</text>
+<text x="70" y="404" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Only ESP TX0 to UNO D0 is needed; UNO TX is not connected.</text>
+<text x="70" y="423" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• The sketch prints no debug text because TX0 goes to the UNO.</text>
+<text x="70" y="442" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Pins are taken from the firmware source. Check against the PCB before production.</text>
+<line x1="320" y1="191.0" x2="610" y2="191.0" stroke="#2e7d32" stroke-width="2.2"/>
+<circle cx="320" cy="191.0" r="3.6" fill="#2e7d32"/>
+<circle cx="610" cy="191.0" r="3.6" fill="#2e7d32"/>
+<text x="308" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="end" >TX0 (GPIO1)</text>
+<text x="622" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="start" >RX (D0)</text>
+<rect x="397.8" y="182.0" width="134.39999999999998" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >9600 baud, one way</text>
+<line x1="320" y1="217.0" x2="610" y2="217.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="217.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="217.0" r="3.6" fill="#222222"/>
+<text x="308" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<line x1="320" y1="265.0" x2="610" y2="265.0" stroke="#c62828" stroke-width="2.2"/>
+<circle cx="320" cy="265.0" r="3.6" fill="#c62828"/>
+<circle cx="610" cy="265.0" r="3.6" fill="#c62828"/>
+<text x="308" y="269.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="end" >3.3V</text>
+<text x="622" y="269.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#c62828" text-anchor="start" >+3.3 V</text>
+<line x1="320" y1="291.0" x2="610" y2="291.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="291.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="291.0" r="3.6" fill="#222222"/>
+<text x="308" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<text x="70" y="479" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: countdown-esp8266-web  |  derived from firmware pin definitions</text>
+</svg>

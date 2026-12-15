@@ -6,18 +6,19 @@ Infra DigiTech Private Limited
 
 ## Documentation
 
-- **User manual:** [docs/user-manual/Rate_Display_Web_Remote_Manual_v1.pdf](docs/user-manual/Rate_Display_Web_Remote_Manual_v1.pdf) (HTML source alongside)
-- **Circuit diagrams:** [hardware/](hardware/README.md)
+- **System user manual:** [docs/user-manual/Rate_Display_Web_Remote_Manual_v1.pdf](docs/user-manual/Rate_Display_Web_Remote_Manual_v1.pdf)
+- **Unit manuals and circuit diagrams:** one for every unit, in the table below
+- **All circuit diagrams:** [hardware/](hardware/README.md)
 - **Technical reference** (pins, protocols, settings, libraries): [docs/technical/](docs/technical/)
 
-## Firmware
+## Units
 
-| Folder | Board | Role |
-|---|---|---|
-| [`firmware/idb/IDB_Remote`](firmware/idb/IDB_Remote) | ESP8266 | IDB board remote |
-| [`firmware/forex/Forex_remote`](firmware/forex/Forex_remote) | ESP8266 | Forex board remote (see known issue: stray `/`) |
+| Unit | Firmware | Unit manual | Circuit diagram |
+|---|---|---|---|
+| IDB Web Remote | [`firmware/idb`](firmware/idb) | [PDF](docs/user-manual/units/IDB_Web_Remote_Manual_v1.pdf) | [SVG](hardware/circuit-diagrams/idb-remote.svg) / [PDF](hardware/circuit-diagrams/idb-remote.pdf) |
+| Forex Web Remote | [`firmware/forex`](firmware/forex) | [PDF](docs/user-manual/units/Forex_Web_Remote_Manual_v1.pdf) | [SVG](hardware/circuit-diagrams/forex-remote.svg) / [PDF](hardware/circuit-diagrams/forex-remote.pdf) |
 
-Each sketch folder keeps its own README. Pre-compiled images, where available, are in a `release/` folder next to the sketch (`.hex` and `.with_bootloader.hex`).
+Pre-compiled images, where available, are in a `release/` folder next to the sketch (`.hex` and `.with_bootloader.hex`).
 
 ## Known issues
 
@@ -34,7 +35,12 @@ rate-display-web-remote/
 │   │   └── idb-remote.md
 │   └── user-manual/
 │       ├── Rate_Display_Web_Remote_Manual_v1.html
-│       └── Rate_Display_Web_Remote_Manual_v1.pdf
+│       ├── Rate_Display_Web_Remote_Manual_v1.pdf
+│       └── units/
+│           ├── Forex_Web_Remote_Manual_v1.html
+│           ├── Forex_Web_Remote_Manual_v1.pdf
+│           ├── IDB_Web_Remote_Manual_v1.html
+│           └── IDB_Web_Remote_Manual_v1.pdf
 ├── firmware/
 │   ├── forex/
 │   │   └── Forex_remote/
@@ -48,5 +54,8 @@ rate-display-web-remote/
     ├── README.md
     ├── Rate_Display_Web_Remote_Circuit_Diagrams_v1.pdf
     └── circuit-diagrams/
-        └── web-remote.svg
+        ├── forex-remote.pdf
+        ├── forex-remote.svg
+        ├── idb-remote.pdf
+        └── idb-remote.svg
 ```

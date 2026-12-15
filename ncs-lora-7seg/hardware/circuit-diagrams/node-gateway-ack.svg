@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 546" width="1000" height="546">
+<rect width="1000" height="546" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#1a4fa0"/>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >LoRa Nurse Call: Node / Gateway (Experimental)</text>
+<text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
+<line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
+<text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
+<text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
+<rect x="70" y="120" width="250" height="272" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
+<text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >ATmega328</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >power.ino (NODE_ID selects</text>
+<text x="86" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >role)</text>
+<rect x="610" y="174" width="320" height="34" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="181.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >LoRa radio</text>
+<text x="750" y="196.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >pins set in wireless.h</text>
+<text x="750" y="209.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >(missing)</text>
+<line x1="740" y1="180" x2="740" y2="202" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="222" width="320" height="86" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="255.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >Bed node I/O</text>
+<text x="750" y="270.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >pins set in nurse.h</text>
+<text x="750" y="283.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >(missing)</text>
+<line x1="740" y1="228" x2="740" y2="302" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="322" width="320" height="60" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="348.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >Display (gateway</text>
+<text x="750" y="363.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >only)</text>
+<line x1="740" y1="328" x2="740" y2="376" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="70" y1="426" x2="96" y2="426" stroke="#1a4fa0" stroke-width="3"/>
+<text x="102" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Signal / bus</text>
+<line x1="193.2" y1="426" x2="219.2" y2="426" stroke="#6a1b9a" stroke-width="3"/>
+<text x="225.2" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Input (button)</text>
+<line x1="329.59999999999997" y1="426" x2="355.59999999999997" y2="426" stroke="#b26a00" stroke-width="3"/>
+<text x="361.59999999999997" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Output (LED, buzzer)</text>
+<line x1="505.59999999999997" y1="426" x2="531.5999999999999" y2="426" stroke="#2e7d32" stroke-width="3"/>
+<text x="537.5999999999999" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Serial (UART)</text>
+<line x1="635.4" y1="426" x2="661.4" y2="426" stroke="#222222" stroke-width="3"/>
+<text x="667.4" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Ground</text>
+<text x="70" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1a4fa0" text-anchor="start" letter-spacing="1">NOTES</text>
+<text x="70" y="478" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• This sketch is incomplete: debug.h, nurse.h, wireless.h and scheduler.h are missing, so exact pins are unknown.</text>
+<text x="70" y="497" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Pins are taken from the firmware source. Check against the PCB before production.</text>
+<line x1="320" y1="191.0" x2="610" y2="191.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="191.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >SPI</text>
+<text x="622" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >LoRa module</text>
+<rect x="404.6" y="182.0" width="120.8" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >pins not in repo</text>
+<line x1="320" y1="239.0" x2="610" y2="239.0" stroke="#6a1b9a" stroke-width="2.2"/>
+<circle cx="320" cy="239.0" r="3.6" fill="#6a1b9a"/>
+<circle cx="610" cy="239.0" r="3.6" fill="#6a1b9a"/>
+<text x="308" y="243.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6a1b9a" text-anchor="end" >?</text>
+<text x="622" y="243.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6a1b9a" text-anchor="start" >Nurse / Reset / Emergency</text>
+<rect x="418.2" y="230.0" width="93.6" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="243.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >BUTTON_E1-E3</text>
+<line x1="320" y1="265.0" x2="610" y2="265.0" stroke="#b26a00" stroke-width="2.2"/>
+<circle cx="320" cy="265.0" r="3.6" fill="#b26a00"/>
+<circle cx="610" cy="265.0" r="3.6" fill="#b26a00"/>
+<text x="308" y="269.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="end" >?</text>
+<text x="622" y="269.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >Sticker LED</text>
+<rect x="421.6" y="256.0" width="86.8" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="269.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >STICKER_LED</text>
+<line x1="320" y1="291.0" x2="610" y2="291.0" stroke="#b26a00" stroke-width="2.2"/>
+<circle cx="320" cy="291.0" r="3.6" fill="#b26a00"/>
+<circle cx="610" cy="291.0" r="3.6" fill="#b26a00"/>
+<text x="308" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="end" >?</text>
+<text x="622" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >Door indicator</text>
+<rect x="411.4" y="282.0" width="107.2" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >DOOR_INDICATOR</text>
+<line x1="320" y1="339.0" x2="610" y2="339.0" stroke="#2e7d32" stroke-width="2.2"/>
+<circle cx="320" cy="339.0" r="3.6" fill="#2e7d32"/>
+<circle cx="610" cy="339.0" r="3.6" fill="#2e7d32"/>
+<text x="308" y="343.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="end" >TX</text>
+<text x="622" y="343.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="start" >RX</text>
+<rect x="428.4" y="330.0" width="73.19999999999999" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="343.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >2400 baud</text>
+<line x1="320" y1="365.0" x2="610" y2="365.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="365.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="365.0" r="3.6" fill="#222222"/>
+<text x="308" y="369.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="369.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<text x="70" y="534" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: node-gateway-ack  |  derived from firmware pin definitions</text>
+</svg>

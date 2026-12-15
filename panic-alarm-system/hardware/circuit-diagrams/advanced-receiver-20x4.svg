@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 914" width="1000" height="914">
 <rect width="1000" height="914" fill="#ffffff"/>
 <rect width="1000" height="8" fill="#1a4fa0"/>
-<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >Advanced Panic Alarm: Receiver</text>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >Panic Alarm (Advanced): Receiver 20x4</text>
 <text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
 <line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
 <text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
 <text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
 <rect x="70" y="120" width="250" height="602" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
 <text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >Arduino UNO</text>
-<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >20x4 STABLE, 16x2 and 20x4 v2</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >Panic_adv_recv_20x4_STABLE</text>
 <rect x="610" y="174" width="320" height="216" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
 <text x="750" y="279.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >LoRa RA-02</text>
 <text x="750" y="294.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >SX1278, 433 MHz</text>
 <line x1="740" y1="180" x2="740" y2="384" stroke="#d5dbe6" stroke-width="1"/>
 <rect x="610" y="404" width="320" height="112" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
-<text x="750" y="450.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >LCD 20x4 / 16x2 I2C</text>
+<text x="750" y="450.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >LCD 20x4 I2C</text>
 <text x="750" y="465.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >PCF8574 backpack, addr</text>
 <text x="750" y="478.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >0x27</text>
 <line x1="740" y1="410" x2="740" y2="510" stroke="#d5dbe6" stroke-width="1"/>
@@ -142,22 +142,22 @@
 <circle cx="320" cy="643.0" r="3.6" fill="#b26a00"/>
 <circle cx="610" cy="643.0" r="3.6" fill="#b26a00"/>
 <text x="308" y="647.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="end" >A0</text>
-<text x="622" y="647.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >Blink LED</text>
-<rect x="401.2" y="634.0" width="127.6" height="16" rx="3" fill="#ffffff"/>
-<text x="465.0" y="647.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >blinks with calls</text>
+<text x="622" y="647.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >LED +</text>
+<rect x="384.2" y="634.0" width="161.6" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="647.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >Blinks while calls wai</text>
 <line x1="320" y1="669.0" x2="610" y2="669.0" stroke="#b26a00" stroke-width="2.2"/>
 <circle cx="320" cy="669.0" r="3.6" fill="#b26a00"/>
 <circle cx="610" cy="669.0" r="3.6" fill="#b26a00"/>
 <text x="308" y="673.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="end" >A1</text>
 <text x="622" y="673.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >Alarm out</text>
-<rect x="414.8" y="660.0" width="100.39999999999999" height="16" rx="3" fill="#ffffff"/>
-<text x="465.0" y="673.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >on with calls</text>
+<rect x="384.2" y="660.0" width="161.6" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="673.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >Alarm output on while </text>
 <line x1="320" y1="695.0" x2="610" y2="695.0" stroke="#b26a00" stroke-width="2.2"/>
 <circle cx="320" cy="695.0" r="3.6" fill="#b26a00"/>
 <circle cx="610" cy="695.0" r="3.6" fill="#b26a00"/>
 <text x="308" y="699.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="end" >A3</text>
-<text x="622" y="699.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >RX LED</text>
-<rect x="404.6" y="686.0" width="120.8" height="16" rx="3" fill="#ffffff"/>
-<text x="465.0" y="699.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >flash on message</text>
-<text x="70" y="902" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: advanced-receiver-lcd  |  derived from firmware pin definitions</text>
+<text x="622" y="699.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >LED +</text>
+<rect x="384.2" y="686.0" width="161.6" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="699.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >Short blink on every m</text>
+<text x="70" y="902" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: advanced-receiver-20x4  |  derived from firmware pin definitions</text>
 </svg>

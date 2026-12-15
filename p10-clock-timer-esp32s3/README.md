@@ -6,18 +6,19 @@ Infra DigiTech Private Limited
 
 ## Documentation
 
-- **User manual:** [docs/user-manual/P10_Clock_Timer_WiFi_Manual_v1.pdf](docs/user-manual/P10_Clock_Timer_WiFi_Manual_v1.pdf) (HTML source alongside)
-- **Circuit diagrams:** [hardware/](hardware/README.md)
+- **System user manual:** [docs/user-manual/P10_Clock_Timer_WiFi_Manual_v1.pdf](docs/user-manual/P10_Clock_Timer_WiFi_Manual_v1.pdf)
+- **Unit manuals and circuit diagrams:** one for every unit, in the table below
+- **All circuit diagrams:** [hardware/](hardware/README.md)
 - **Technical reference** (pins, protocols, settings, libraries): [docs/technical/](docs/technical/)
 
-## Firmware
+## Units
 
-| Folder | Board | Role |
-|---|---|---|
-| [`firmware/P10_Clock_Fixedd`](firmware/P10_Clock_Fixedd) | ESP32-S3 N16R8 | Current firmware v3.6.2 (Days Left auto countdown, Elegant font) |
-| [`firmware/archive/v3.5.1/Clock_working`](firmware/archive/v3.5.1/Clock_working) | ESP32-S3 N16R8 | Previous firmware v3.5.1, kept for reference |
+| Unit | Firmware | Unit manual | Circuit diagram |
+|---|---|---|---|
+| P10 Clock & Timer Controller v3.6.2 | [`firmware/P10_Clock_Fixedd`](firmware/P10_Clock_Fixedd) | [PDF](docs/user-manual/units/P10_Clock_Controller_v3.6.2_Manual_v1.pdf) | [SVG](hardware/circuit-diagrams/p10-clock-controller-v3.6.2.svg) / [PDF](hardware/circuit-diagrams/p10-clock-controller-v3.6.2.pdf) |
+| P10 Clock & Timer Controller v3.5.1 | [`firmware/archive/v3.5.1/Clock_working`](firmware/archive/v3.5.1/Clock_working) | [PDF](docs/user-manual/units/P10_Clock_Controller_v3.5.1_Manual_v1.pdf) | [SVG](hardware/circuit-diagrams/p10-clock-controller-v3.5.1.svg) / [PDF](hardware/circuit-diagrams/p10-clock-controller-v3.5.1.pdf) |
 
-Each sketch folder keeps its own README. Pre-compiled images, where available, are in a `release/` folder next to the sketch (`.hex` and `.with_bootloader.hex`).
+Pre-compiled images, where available, are in a `release/` folder next to the sketch (`.hex` and `.with_bootloader.hex`).
 
 ## Repository layout
 
@@ -30,7 +31,12 @@ p10-clock-timer-esp32s3/
 │   │   └── p10-clock-fixed-v3.6.2.md
 │   └── user-manual/
 │       ├── P10_Clock_Timer_WiFi_Manual_v1.html
-│       └── P10_Clock_Timer_WiFi_Manual_v1.pdf
+│       ├── P10_Clock_Timer_WiFi_Manual_v1.pdf
+│       └── units/
+│           ├── P10_Clock_Controller_v3.5.1_Manual_v1.html
+│           ├── P10_Clock_Controller_v3.5.1_Manual_v1.pdf
+│           ├── P10_Clock_Controller_v3.6.2_Manual_v1.html
+│           └── P10_Clock_Controller_v3.6.2_Manual_v1.pdf
 ├── firmware/
 │   ├── P10_Clock_Fixedd/
 │   │   ├── DMD32.cpp
@@ -54,5 +60,8 @@ p10-clock-timer-esp32s3/
     ├── P10_Clock_Timer_WiFi_Circuit_Diagrams_v1.pdf
     ├── README.md
     └── circuit-diagrams/
-        └── clock-controller-esp32s3.svg
+        ├── p10-clock-controller-v3.5.1.pdf
+        ├── p10-clock-controller-v3.5.1.svg
+        ├── p10-clock-controller-v3.6.2.pdf
+        └── p10-clock-controller-v3.6.2.svg
 ```

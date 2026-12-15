@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 662" width="1000" height="662">
+<rect width="1000" height="662" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#1a4fa0"/>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >QMS Calling Unit, Lotus (ATmega8)</text>
+<text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
+<line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
+<text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
+<text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
+<rect x="70" y="120" width="250" height="350" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
+<text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >ATmega8</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >`MTT-lotus.ASM`,</text>
+<text x="86" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >`mtt-lotus.hex`</text>
+<rect x="610" y="174" width="320" height="86" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="214.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >ESP8266 Wi-Fi bridge</text>
+<text x="750" y="229.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >UART 2400 baud</text>
+<line x1="740" y1="180" x2="740" y2="254" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="274" width="320" height="86" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="307.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >Display</text>
+<text x="750" y="322.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >8-bit bus (inferred from</text>
+<text x="750" y="335.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >MTT.ASM)</text>
+<line x1="740" y1="280" x2="740" y2="354" stroke="#d5dbe6" stroke-width="1"/>
+<rect x="610" y="374" width="320" height="86" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
+<text x="750" y="407.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >Setup keys</text>
+<text x="750" y="422.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >read in setup mode</text>
+<text x="750" y="435.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >(inferred)</text>
+<line x1="740" y1="380" x2="740" y2="454" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="70" y1="504" x2="96" y2="504" stroke="#2e7d32" stroke-width="3"/>
+<text x="102" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Serial (UART)</text>
+<line x1="199.8" y1="504" x2="225.8" y2="504" stroke="#222222" stroke-width="3"/>
+<text x="231.8" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Ground</text>
+<line x1="283.4" y1="504" x2="309.4" y2="504" stroke="#1a4fa0" stroke-width="3"/>
+<text x="315.4" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Signal / bus</text>
+<line x1="406.59999999999997" y1="504" x2="432.59999999999997" y2="504" stroke="#6a1b9a" stroke-width="3"/>
+<text x="438.59999999999997" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#333" text-anchor="start" >Input (button)</text>
+<text x="70" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1a4fa0" text-anchor="start" letter-spacing="1">NOTES</text>
+<text x="70" y="556" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• UART 2400 baud (UBRR = 25 at 1 MHz).</text>
+<text x="70" y="575" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• PC4 / PC5 are also driven by a bit-banged two-wire routine in MTT.ASM (likely a serial memory).</text>
+<text x="70" y="594" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Ports other than the UART are read from MTT.ASM and are not confirmed. Check them on the PCB before relying on them.</text>
+<text x="70" y="613" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#333" text-anchor="start" >• Pins are taken from the firmware source. Check against the PCB before production.</text>
+<line x1="320" y1="191.0" x2="610" y2="191.0" stroke="#2e7d32" stroke-width="2.2"/>
+<circle cx="320" cy="191.0" r="3.6" fill="#2e7d32"/>
+<circle cx="610" cy="191.0" r="3.6" fill="#2e7d32"/>
+<text x="308" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="end" >PD0 / RXD (2)</text>
+<text x="622" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="start" >TX</text>
+<rect x="428.4" y="182.0" width="73.19999999999999" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="195.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >2400 baud</text>
+<line x1="320" y1="217.0" x2="610" y2="217.0" stroke="#2e7d32" stroke-width="2.2"/>
+<circle cx="320" cy="217.0" r="3.6" fill="#2e7d32"/>
+<circle cx="610" cy="217.0" r="3.6" fill="#2e7d32"/>
+<text x="308" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="end" >PD1 / TXD (3)</text>
+<text x="622" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2e7d32" text-anchor="start" >RX</text>
+<rect x="428.4" y="208.0" width="73.19999999999999" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="221.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >2400 baud</text>
+<line x1="320" y1="243.0" x2="610" y2="243.0" stroke="#222222" stroke-width="2.2"/>
+<circle cx="320" cy="243.0" r="3.6" fill="#222222"/>
+<circle cx="610" cy="243.0" r="3.6" fill="#222222"/>
+<text x="308" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="end" >GND</text>
+<text x="622" y="247.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222" text-anchor="start" >GND</text>
+<line x1="320" y1="291.0" x2="610" y2="291.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="291.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="291.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >PB0-PB7</text>
+<text x="622" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >D0-D7</text>
+<rect x="431.8" y="282.0" width="66.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >data bus</text>
+<line x1="320" y1="317.0" x2="610" y2="317.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="317.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="317.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >PD5</text>
+<text x="622" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >E / strobe</text>
+<rect x="431.8" y="308.0" width="66.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >inferred</text>
+<line x1="320" y1="343.0" x2="610" y2="343.0" stroke="#1a4fa0" stroke-width="2.2"/>
+<circle cx="320" cy="343.0" r="3.6" fill="#1a4fa0"/>
+<circle cx="610" cy="343.0" r="3.6" fill="#1a4fa0"/>
+<text x="308" y="347.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="end" >PD6</text>
+<text x="622" y="347.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4fa0" text-anchor="start" >RS</text>
+<rect x="431.8" y="334.0" width="66.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="347.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >inferred</text>
+<line x1="320" y1="391.0" x2="610" y2="391.0" stroke="#6a1b9a" stroke-width="2.2"/>
+<circle cx="320" cy="391.0" r="3.6" fill="#6a1b9a"/>
+<circle cx="610" cy="391.0" r="3.6" fill="#6a1b9a"/>
+<text x="308" y="395.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6a1b9a" text-anchor="end" >PC3</text>
+<text x="622" y="395.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6a1b9a" text-anchor="start" >Key</text>
+<rect x="431.8" y="382.0" width="66.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="395.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >inferred</text>
+<line x1="320" y1="417.0" x2="610" y2="417.0" stroke="#6a1b9a" stroke-width="2.2"/>
+<circle cx="320" cy="417.0" r="3.6" fill="#6a1b9a"/>
+<circle cx="610" cy="417.0" r="3.6" fill="#6a1b9a"/>
+<text x="308" y="421.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6a1b9a" text-anchor="end" >PC4</text>
+<text x="622" y="421.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6a1b9a" text-anchor="start" >Key</text>
+<rect x="431.8" y="408.0" width="66.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="421.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >inferred</text>
+<line x1="320" y1="443.0" x2="610" y2="443.0" stroke="#6a1b9a" stroke-width="2.2"/>
+<circle cx="320" cy="443.0" r="3.6" fill="#6a1b9a"/>
+<circle cx="610" cy="443.0" r="3.6" fill="#6a1b9a"/>
+<text x="308" y="447.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6a1b9a" text-anchor="end" >PC5</text>
+<text x="622" y="447.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6a1b9a" text-anchor="start" >Key</text>
+<rect x="431.8" y="434.0" width="66.4" height="16" rx="3" fill="#ffffff"/>
+<text x="465.0" y="447.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >inferred</text>
+<text x="70" y="650" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: qms-lotus-calling-unit  |  derived from firmware pin definitions</text>
+</svg>

@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 814" width="1000" height="814">
 <rect width="1000" height="814" fill="#ffffff"/>
 <rect width="1000" height="8" fill="#1a4fa0"/>
-<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >Countdown Timer: Display Controller</text>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >Countdown Timer: UNO Display (3 x 1)</text>
 <text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
 <line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
 <text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
 <text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
 <rect x="70" y="120" width="250" height="502" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
 <text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >Arduino UNO</text>
-<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >P10_COUNTDOWN (3x1) or</text>
-<text x="86" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >3x2panel</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >P10_COUNTDOWN, 3 P10 panels</text>
+<text x="86" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >(96 x 16)</text>
 <rect x="610" y="174" width="320" height="190" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
 <text x="750" y="266.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >P10 panels (HUB12)</text>
 <text x="750" y="281.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >DMD2 SPIDMD default pins</text>
@@ -129,5 +129,5 @@
 <text x="622" y="599.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >IN</text>
 <rect x="391.0" y="586.0" width="148.0" height="16" rx="3" fill="#ffffff"/>
 <text x="465.0" y="599.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >active LOW (default)</text>
-<text x="70" y="802" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: countdown-uno-display  |  derived from firmware pin definitions</text>
+<text x="70" y="802" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: countdown-uno-3x1  |  derived from firmware pin definitions</text>
 </svg>

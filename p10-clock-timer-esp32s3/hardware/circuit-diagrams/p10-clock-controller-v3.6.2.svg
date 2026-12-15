@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 888" width="1000" height="888">
 <rect width="1000" height="888" fill="#ffffff"/>
 <rect width="1000" height="8" fill="#1a4fa0"/>
-<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >P10 Clock / Timer Controller</text>
+<text x="70" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2a41" text-anchor="start" >P10 Clock &amp; Timer Controller v3.6.2</text>
 <text x="70" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" letter-spacing="0.6">CIRCUIT / WIRING DIAGRAM  |  INFRA DIGITECH PRIVATE LIMITED</text>
 <line x1="70" y1="88" x2="930" y2="88" stroke="#dde3ec"/>
 <text x="308" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="end" >CONTROLLER PIN</text>
 <text x="622" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#8a96a8" text-anchor="start" >MODULE PIN</text>
 <rect x="70" y="120" width="250" height="576" rx="10" fill="#eef3fb" stroke="#1a4fa0" stroke-width="2"/>
 <text x="86" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a4fa0" text-anchor="start" >ESP32-S3</text>
-<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >N16R8 (16 MB flash, 8 MB</text>
-<text x="86" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >PSRAM)</text>
+<text x="86" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >N16R8, firmware</text>
+<text x="86" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start" >P10_Clock_Fixedd (v3.6.2)</text>
 <rect x="610" y="174" width="320" height="190" rx="8" fill="#ffffff" stroke="#9aa9c2" stroke-width="1.6"/>
 <text x="750" y="259.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1b2a41" text-anchor="start" >P10 panels (HUB12)</text>
 <text x="750" y="274.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#666" text-anchor="start" >first panel input</text>
@@ -147,5 +147,5 @@
 <text x="622" y="673.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#b26a00" text-anchor="start" >LED</text>
 <rect x="411.4" y="660.0" width="107.2" height="16" rx="3" fill="#ffffff"/>
 <text x="465.0" y="673.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#555" text-anchor="middle" >off by default</text>
-<text x="70" y="876" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: clock-controller-esp32s3  |  derived from firmware pin definitions</text>
+<text x="70" y="876" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#999" text-anchor="start" >Drawing: p10-clock-controller-v3.6.2  |  derived from firmware pin definitions</text>
 </svg>
